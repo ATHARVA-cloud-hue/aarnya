@@ -1,0 +1,25 @@
+# NETRA -- Python dependencies.
+#
+# Deliberately short. The data pipeline (`pipeline/`) uses NOTHING outside the
+# standard library except NumPy, because Windows Application Control on the
+# development machine blocks the compiled wheels for pandas, pyproj, scipy and
+# therefore scikit-learn and statsmodels too. The shapefile reader, the UTM
+# projection and every statistical estimator are implemented from their
+# published specifications instead. See README.md.
+
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.14.4
+python-multipart==0.0.34   # multipart intake for report photos and camera frames
+httpx==0.29.0              # outbound WhatsApp / Twilio dispatch
+
+numpy==2.5.4               # the driver model only; the ingest needs no NumPy
+
+pytest==9.2.0
+
+# Optional, for the real camera-trap detector. These will NOT install under
+# Windows Application Control; /cameras states so and returns a labelled stub.
+# Install on an unrestricted machine and set NETRA_MEGADETECTOR=1.
+#   torch>=2.0
+#   torchvision
+#   PytorchWildlife

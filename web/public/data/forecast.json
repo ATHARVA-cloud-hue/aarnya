@@ -1,0 +1,378 @@
+{
+ "status": "explanatory",
+ "status_label": "Explanatory \u2014 not yet predictive",
+ "headline": "Explanatory driver model \u00b7 not yet predictive \u00b7 needs multi-year panel",
+ "n_cells_total": 685,
+ "n_cells_scored": 681,
+ "n_cells_dropped": 4,
+ "outcome": {
+  "field": "ndvi_loss",
+  "window": "dry season 2022/23 \u2192 2025/26",
+  "mean": 0.002748,
+  "sd": 0.031914,
+  "min": -0.07641,
+  "max": 0.129725,
+  "events": 51,
+  "event_share": 0.0749,
+  "event_threshold": 0.05
+ },
+ "variance_explained": [
+  {
+   "spec": "explanatory",
+   "label": "Explanatory (includes in-cell built-up)",
+   "r2": 0.154,
+   "adj_r2": 0.1464,
+   "caveat": "In-cell built-up is partly mechanical to NDVI loss. Describes, does not predict."
+  },
+  {
+   "spec": "exogenous",
+   "label": "Exogenous (pressure measured in the surroundings)",
+   "r2": 0.1823,
+   "adj_r2": 0.1738,
+   "caveat": "The headline spec. No in-cell concrete, so no tautology."
+  },
+  {
+   "spec": "spatial",
+   "label": "Spatial lag-X (direct + spillover terms)",
+   "r2": 0.2065,
+   "adj_r2": 0.1898,
+   "caveat": "Adds W\u00b7x spillover terms. Best fit, still one period."
+  }
+ ],
+ "spatial_autocorrelation": {
+  "outcome": {
+   "moran_i": 0.3586,
+   "p": 0.001,
+   "reading": "Loss is clustered in space, not scattered at random."
+  },
+  "residual_ols": {
+   "moran_i": 0.2575,
+   "p": 0.001,
+   "reading": "Clustering REMAINS after the exogenous OLS: the drivers do not account for it."
+  },
+  "residual_slx": {
+   "moran_i": 0.2357,
+   "p": 0.001,
+   "reading": "The spatial model absorbs some, not all, of the dependence."
+  },
+  "permutations": 999
+ },
+ "occurrence_model": {
+  "question": "Did a loss event (\u2265 0.05 NDVI drop) happen in this cell?",
+  "auc": 0.8355,
+  "pseudo_r2": 0.215,
+  "events": 51,
+  "n": 681,
+  "odds": [
+   {
+    "name": "forest_base",
+    "label": "Baseline forest cover",
+    "odds_ratio": 0.677,
+    "p": 0.3851,
+    "significant": false
+   },
+   {
+    "name": "nbr_builtup",
+    "label": "Built-up, surrounding",
+    "odds_ratio": 0.5289,
+    "p": 0.1488,
+    "significant": false
+   },
+   {
+    "name": "nbr_people",
+    "label": "Population, surrounding",
+    "odds_ratio": 1.8074,
+    "p": 0.1413,
+    "significant": false
+   },
+   {
+    "name": "slope",
+    "label": "Terrain slope",
+    "odds_ratio": 0.0331,
+    "p": 0.0013,
+    "significant": true
+   },
+   {
+    "name": "dist_edge",
+    "label": "Distance to park edge",
+    "odds_ratio": 0.7386,
+    "p": 0.1271,
+    "significant": false
+   },
+   {
+    "name": "frag",
+    "label": "Fragmentation",
+    "odds_ratio": 1.0363,
+    "p": 0.8882,
+    "significant": false
+   },
+   {
+    "name": "conn",
+    "label": "Connectivity",
+    "odds_ratio": 1.4725,
+    "p": 0.3998,
+    "significant": false
+   }
+  ],
+  "reading": "Classifying WHERE loss occurred works far better than predicting HOW MUCH."
+ },
+ "drivers": [
+  {
+   "name": "nbr_builtup",
+   "label": "Built-up, surrounding",
+   "note": "Construction pressure in the 8 neighbouring cells. Exogenous to this cell's own NDVI.",
+   "source": "ESA WorldCover class 50, spatial lag",
+   "beta": -0.5013,
+   "se": 0.135,
+   "p": 0.0002,
+   "significant": true,
+   "direction": "reduces loss"
+  },
+  {
+   "name": "nbr_people",
+   "label": "Population, surrounding",
+   "note": "Settlement pressure in the 8 neighbouring cells.",
+   "source": "WorldPop 2020, spatial lag",
+   "beta": 0.3109,
+   "se": 0.1342,
+   "p": 0.0206,
+   "significant": true,
+   "direction": "increases loss"
+  },
+  {
+   "name": "forest_base",
+   "label": "Baseline forest cover",
+   "note": "You can only lose what you had. In-cell forest fraction at the start of the window.",
+   "source": "ESA WorldCover class 10",
+   "beta": -0.2598,
+   "se": 0.0761,
+   "p": 0.0006,
+   "significant": true,
+   "direction": "reduces loss"
+  },
+  {
+   "name": "dist_edge",
+   "label": "Distance to park edge",
+   "note": "Kilometres to the nearest SGNP or Tungareshwar boundary.",
+   "source": "Protected-area boundaries",
+   "beta": -0.1167,
+   "se": 0.043,
+   "p": 0.0066,
+   "significant": true,
+   "direction": "reduces loss"
+  },
+  {
+   "name": "slope",
+   "label": "Terrain slope",
+   "note": "Mean slope in degrees. Steep ground resists clearing.",
+   "source": "SRTM 30 m",
+   "beta": -0.0818,
+   "se": 0.0509,
+   "p": 0.108,
+   "significant": false,
+   "direction": "reduces loss"
+  },
+  {
+   "name": "conn",
+   "label": "Connectivity",
+   "note": "Mean forest cover across the 8 neighbours: high in continuous canopy.",
+   "source": "Derived, ESA WorldCover",
+   "beta": -0.0624,
+   "se": 0.0699,
+   "p": 0.3716,
+   "significant": false,
+   "direction": "reduces loss"
+  },
+  {
+   "name": "frag",
+   "label": "Fragmentation",
+   "note": "Standard deviation of forest cover across the 8 neighbours: high where forest is patchy.",
+   "source": "Derived, ESA WorldCover",
+   "beta": -0.0373,
+   "se": 0.0342,
+   "p": 0.2759,
+   "significant": false,
+   "direction": "reduces loss"
+  }
+ ],
+ "importance": [
+  {
+   "name": "slope",
+   "label": "Terrain slope",
+   "importance": 0.2784,
+   "std": 0.0224
+  },
+  {
+   "name": "nbr_builtup",
+   "label": "Built-up, surrounding",
+   "importance": 0.2539,
+   "std": 0.0183
+  },
+  {
+   "name": "dist_edge",
+   "label": "Distance to park edge",
+   "importance": 0.1521,
+   "std": 0.0142
+  },
+  {
+   "name": "conn",
+   "label": "Connectivity",
+   "importance": 0.1455,
+   "std": 0.0103
+  },
+  {
+   "name": "forest_base",
+   "label": "Baseline forest cover",
+   "importance": 0.1213,
+   "std": 0.0112
+  },
+  {
+   "name": "nbr_people",
+   "label": "Population, surrounding",
+   "importance": 0.1154,
+   "std": 0.0075
+  },
+  {
+   "name": "frag",
+   "label": "Fragmentation",
+   "importance": 0.0948,
+   "std": 0.0057
+  }
+ ],
+ "importance_method": "Permutation importance on a gradient-boosted ensemble: the drop in R\u00b2 when one predictor is shuffled. Read this before the betas \u2014 it is not destabilised by collinearity.",
+ "gb_in_sample_r2": 0.672,
+ "cross_validation": {
+  "random": {
+   "r2": 0.1263,
+   "rmse": 0.02792,
+   "folds": 25,
+   "label": "Random folds"
+  },
+  "spatial": {
+   "r2": -0.4417,
+   "rmse": 0.03032,
+   "folds": 22,
+   "label": "Spatial blocks (5\u00d75)"
+  },
+  "verdict": "Held out a random sample, the model looks useful; held out a whole region, it fails. One period is not enough to predict a new area."
+ },
+ "collinearity": {
+  "rows": [
+   {
+    "name": "forest_base",
+    "label": "Baseline forest cover",
+    "vif": 6.56,
+    "redundant": true
+   },
+   {
+    "name": "builtup_in",
+    "label": "Built-up, in-cell",
+    "vif": 11.47,
+    "redundant": true
+   },
+   {
+    "name": "nbr_builtup",
+    "label": "Built-up, surrounding",
+    "vif": 15.6,
+    "redundant": true
+   },
+   {
+    "name": "people",
+    "label": "Population, in-cell",
+    "vif": 22.89,
+    "redundant": true
+   },
+   {
+    "name": "nbr_people",
+    "label": "Population, surrounding",
+    "vif": 25.57,
+    "redundant": true
+   },
+   {
+    "name": "slope",
+    "label": "Terrain slope",
+    "vif": 3.7,
+    "redundant": false
+   },
+   {
+    "name": "dist_edge",
+    "label": "Distance to park edge",
+    "vif": 1.35,
+    "redundant": false
+   },
+   {
+    "name": "frag",
+    "label": "Fragmentation",
+    "vif": 1.25,
+    "redundant": false
+   },
+   {
+    "name": "conn",
+    "label": "Connectivity",
+    "vif": 5.4,
+    "redundant": true
+   },
+   {
+    "name": "interface",
+    "label": "Forest-city interface",
+    "vif": 5.13,
+    "redundant": true
+   }
+  ],
+  "redundant": [
+   "forest_base",
+   "builtup_in",
+   "nbr_builtup",
+   "people",
+   "nbr_people",
+   "conn",
+   "interface"
+  ],
+  "reading": "Population, built-up and night-time activity all measure the same thing: urbanness. Individual coefficients are therefore unstable, and the importance ranking is the more reliable read."
+ },
+ "pending_drivers": [
+  {
+   "driver": "Mining and quarrying",
+   "needs": "landuse=quarry polygons; distance-to-quarry per cell",
+   "source": "Geofabrik OSM extract (downloaded, not yet joined to the grid)",
+   "status": "pending"
+  },
+  {
+   "driver": "Roads and infrastructure",
+   "needs": "road density per cell, distance-to-road, and roads NEW within the window",
+   "source": "Geofabrik OSM extract (downloaded, not yet joined to the grid)",
+   "status": "pending"
+  }
+ ],
+ "specs": {
+  "explanatory": [
+   "forest_base",
+   "builtup_in",
+   "people",
+   "slope",
+   "dist_edge",
+   "frag"
+  ],
+  "exogenous": [
+   "forest_base",
+   "nbr_builtup",
+   "nbr_people",
+   "slope",
+   "dist_edge",
+   "frag",
+   "conn"
+  ]
+ },
+ "method": {
+  "weights": "k-nearest neighbours, k=8, row-standardised",
+  "estimators": "OLS with HC3-robust SE; logistic by IRLS; gradient boosting (300 trees, depth 3, lr 0.03, subsample 0.8)",
+  "implementation": "Pure NumPy. Windows Application Control blocks the compiled wheels for scipy (and therefore scikit-learn) and pandas (and therefore statsmodels) on this machine, so every estimator above is implemented from its published definition. Figures sit close to, not exactly on, the scikit-learn reference run.",
+  "seed": 42
+ },
+ "what_would_make_it_predictive": [
+  "A multi-year NDVI panel, so each period's loss is predicted from the PRECEDING period's conditions rather than its own.",
+  "Lagged predictors throughout, which also removes the in-cell built-up tautology.",
+  "The two pending OSM drivers: roads (density, distance, and roads NEW in the window) and quarrying.",
+  "Validation by spatial block, held as the headline score \u2014 never by random fold."
+ ]
+}

@@ -1,0 +1,66 @@
+# ---------------------------------------------------------------------------
+# Secrets. Never commit these.
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+
+# ---------------------------------------------------------------------------
+# Operator data.
+#
+# Citizen-report photographs and camera frames are uploaded by members of the
+# public and may show people, vehicles and homes. They are stored outside the
+# repository on purpose and must never enter version control.
+# ---------------------------------------------------------------------------
+data/uploads/
+
+# The operator database holds reports, alerts, dispatch records and the audit
+# trail. It is rebuilt by the pipeline; committing it would ship test data.
+data/processed/*.sqlite
+data/processed/*.sqlite-journal
+data/processed/*.sqlite-wal
+
+# ---------------------------------------------------------------------------
+# Large raw archives. The pipeline reads them from the source folder given by
+# --source; they are not part of the repository.
+# ---------------------------------------------------------------------------
+*.zip
+*.tif
+*.tiff
+data/raw/
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------------------
+# Node and the web build
+# ---------------------------------------------------------------------------
+node_modules/
+web/dist/
+web/node_modules/
+web/.vite/
+web/test-results/
+web/playwright-report/
+web/blob-report/
+web/screenshots/
+*.log
+
+# ---------------------------------------------------------------------------
+# Editors and OS
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+!.vscode/extensions.json

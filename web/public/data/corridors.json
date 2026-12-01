@@ -1,0 +1,190 @@
+{
+ "status": "modelled",
+ "status_label": "Modelled connectivity \u2014 not field-verified",
+ "claim": "These cells are modelled as the lowest-resistance route between SGNP and Tungareshwar.",
+ "not_claimed": "That leopards use this route. No collar track, camera sequence or field survey was used to produce or to check it.",
+ "formula": "resistance = 100 \u00d7 (0.45 \u00d7 built-up + 0.35 \u00d7 (1 \u2212 forest) + 0.20 \u00d7 clamp(slope / 25))",
+ "weights": {
+  "builtup": 0.45,
+  "forest_absent": 0.35,
+  "slope": 0.2
+ },
+ "blocks": [
+  {
+   "label": "Southern block (Sanjay Gandhi National Park)",
+   "cells": 93,
+   "mean_lat": 19.2216
+  },
+  {
+   "label": "Northern block (Tungareshwar WLS)",
+   "cells": 92,
+   "mean_lat": 19.4068
+  }
+ ],
+ "separation_sensitivity": [
+  {
+   "threshold": 0.6,
+   "blocks": 1,
+   "sizes": [
+    261
+   ],
+   "separated": false
+  },
+  {
+   "threshold": 0.7,
+   "blocks": 1,
+   "sizes": [
+    238
+   ],
+   "separated": false
+  },
+  {
+   "threshold": 0.8,
+   "blocks": 2,
+   "sizes": [
+    93,
+    92
+   ],
+   "separated": true
+  }
+ ],
+ "separation_note": "The two forests resolve as separate blocks only at 80% canopy. At 60% and 70% they are ONE connected block in the WorldCover data: tree cover still runs between them. What actually severs the connection is linear infrastructure - a highway and a railway - which a 1 km grid cannot resolve and which is not in this surface.",
+ "block_rule": "Endpoints are the two largest contiguous blocks of >= 80% tree cover, found by flood fill over the grid. They are derived from the measured canopy, not from a hand-drawn boundary.",
+ "method": "Dijkstra least-cost path on an 8-neighbour graph of the 1 km grid. Step cost is the mean resistance of the two cells times the step length. Cells with no resistance measurement are impassable, never free.",
+ "path_cells": [
+  "C267",
+  "C282",
+  "C298",
+  "C315",
+  "C331",
+  "C349",
+  "C366",
+  "C384"
+ ],
+ "path_length_km": 7.84,
+ "path_cost": 109.0,
+ "gap_cells": [
+  {
+   "cell_id": "C282",
+   "rank": 1,
+   "lat": 19.29247,
+   "lon": 72.92069,
+   "resistance": 17.25,
+   "forest": 0.700349972370602,
+   "builtup": 0.0,
+   "slope": 8.455175300869303,
+   "tier": "green",
+   "nearest_locality": "Ghodbunder",
+   "low_resistance": false
+  },
+  {
+   "cell_id": "C298",
+   "rank": 2,
+   "lat": 19.30151,
+   "lon": 72.92057,
+   "resistance": 8.92,
+   "forest": 1.0,
+   "builtup": 0.0,
+   "slope": 11.153666200838844,
+   "tier": "green",
+   "nearest_locality": "Ghodbunder",
+   "low_resistance": true
+  },
+  {
+   "cell_id": "C315",
+   "rank": 3,
+   "lat": 19.31065,
+   "lon": 72.92997,
+   "resistance": 8.96,
+   "forest": 1.0,
+   "builtup": 0.0,
+   "slope": 11.200340908538521,
+   "tier": "green",
+   "nearest_locality": "Ghodbunder",
+   "low_resistance": true
+  },
+  {
+   "cell_id": "C331",
+   "rank": 4,
+   "lat": 19.31968,
+   "lon": 72.92986,
+   "resistance": 10.81,
+   "forest": 0.973587268842555,
+   "builtup": 0.0,
+   "slope": 12.360426722474958,
+   "tier": "green",
+   "nearest_locality": "Kaman",
+   "low_resistance": true
+  },
+  {
+   "cell_id": "C349",
+   "rank": 5,
+   "lat": 19.32882,
+   "lon": 72.93926,
+   "resistance": 16.0,
+   "forest": 0.805800198990308,
+   "builtup": 0.009396764564985,
+   "slope": 10.980886197983182,
+   "tier": "green",
+   "nearest_locality": "Kaman",
+   "low_resistance": false
+  },
+  {
+   "cell_id": "C366",
+   "rank": 6,
+   "lat": 19.33785,
+   "lon": 72.93914,
+   "resistance": 20.79,
+   "forest": 0.649226804123711,
+   "builtup": 0.0,
+   "slope": 10.64601657066928,
+   "tier": "green",
+   "nearest_locality": "Kaman",
+   "low_resistance": false
+  }
+ ],
+ "gap_count": 6,
+ "narrowest": {
+  "cell_id": "C298",
+  "rank": 2,
+  "lat": 19.30151,
+  "lon": 72.92057,
+  "resistance": 8.92,
+  "forest": 1.0,
+  "builtup": 0.0,
+  "slope": 11.153666200838844,
+  "tier": "green",
+  "nearest_locality": "Ghodbunder",
+  "low_resistance": true
+ },
+ "low_resistance_cutoff": 14.69,
+ "low_resistance_pct": 25.0,
+ "resistance_stats": {
+  "min": 2.45,
+  "max": 76.53,
+  "mean": 29.39,
+  "measured": 685,
+  "unmeasured": 0
+ },
+ "missing_barriers": [
+  {
+   "name": "National Highway 48 (Mumbai\u2013Ahmedabad)",
+   "effect": "Eight to ten lanes with a median barrier, running north-south directly through the gap. Crossings are at-grade and lethal.",
+   "status": "pending",
+   "source": "Geofabrik OSM extract (downloaded, not yet joined to the grid)"
+  },
+  {
+   "name": "Western Railway, Mumbai\u2013Vasai section",
+   "effect": "Electrified multi-track line parallel to the highway, with boundary walling along much of its length.",
+   "status": "pending",
+   "source": "Geofabrik OSM extract (downloaded, not yet joined to the grid)"
+  }
+ ],
+ "barrier_caveat": "NH-48 and the Western Railway run through this gap and are NOT in the resistance surface. The modelled route therefore crosses more freely than the real landscape allows.",
+ "what_would_verify_it": [
+  "GPS-collar tracks across the gap, which is the only direct evidence of use.",
+  "A camera sequence showing the same individual on both sides, by rosette match.",
+  "Roads and railways joined to the grid, so the barriers enter the surface.",
+  "A circuit-theory surface (Circuitscape or Omniscape) in place of a single least-cost path."
+ ]
+}

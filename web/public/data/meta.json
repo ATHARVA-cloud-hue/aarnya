@@ -1,0 +1,717 @@
+{
+ "generated_at": "2026-12-01T13:23:23+00:00",
+ "cell_count": 685,
+ "source_crs": "EPSG:32643",
+ "target_crs": "EPSG:4326",
+ "bbox": [
+  72.817748,
+  19.106511,
+  73.029805,
+  19.53108
+ ],
+ "centroid_bbox": [
+  72.82257,
+  19.111082,
+  73.024994,
+  19.526508
+ ],
+ "total_population": 6196385,
+ "stats": {
+  "ndvi_loss": {
+   "field": "ndvi_loss",
+   "count": 681,
+   "nulls": 4,
+   "min": -0.076410182462152,
+   "max": 0.129725067617978,
+   "mean": 0.0027483923894245947,
+   "sum": 1.871655217198149,
+   "p25": -0.016345934648407,
+   "p50": -0.001351376787262,
+   "p75": 0.01880971647761,
+   "p95": 0.064893554479946
+  },
+  "forest": {
+   "field": "forest",
+   "count": 685,
+   "nulls": 0,
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.5214504645922877,
+   "sum": 357.1935682457171,
+   "p25": 0.205367990869261,
+   "p50": 0.462057273430878,
+   "p75": 0.895821049528302,
+   "p95": 1.0
+  },
+  "builtup": {
+   "field": "builtup",
+   "count": 685,
+   "nulls": 0,
+   "min": 0.0,
+   "max": 0.927238530756749,
+   "mean": 0.1635711270415867,
+   "sum": 112.04622202348688,
+   "p25": 0.0,
+   "p50": 0.009385351490615,
+   "p75": 0.205603686635945,
+   "p95": 0.780559270360043
+  },
+  "pop": {
+   "field": "pop",
+   "count": 683,
+   "nulls": 2,
+   "min": 2.139584136310323,
+   "max": 546.0848908855309,
+   "mean": 90.72305868182235,
+   "sum": 61963.84907968467,
+   "p25": 8.974928741868789,
+   "p50": 21.371418663391808,
+   "p75": 110.9522922407693,
+   "p95": 396.4642637246026
+  },
+  "people": {
+   "field": "people",
+   "count": 685,
+   "nulls": 0,
+   "min": 0.0,
+   "max": 54608.489088553084,
+   "mean": 9045.817383895572,
+   "sum": 6196384.907968467,
+   "p25": 895.4723037950044,
+   "p50": 2133.005782870923,
+   "p75": 11014.605836751187,
+   "p95": 39641.17919903528
+  },
+  "slope": {
+   "field": "slope",
+   "count": 685,
+   "nulls": 0,
+   "min": 0.0,
+   "max": 27.409286423753084,
+   "mean": 6.6070935579541645,
+   "sum": 4525.8590871986025,
+   "p25": 2.169593349092536,
+   "p50": 4.30125304173492,
+   "p75": 10.203047705741547,
+   "p95": 17.93845519675095
+  },
+  "interface": {
+   "field": "interface",
+   "count": 685,
+   "nulls": 0,
+   "min": 0.0,
+   "max": 0.998673,
+   "mean": 0.1889528116788321,
+   "sum": 129.432676,
+   "p25": 0.0,
+   "p50": 0.007306,
+   "p75": 0.32591,
+   "p95": 0.8400729999999995
+  },
+  "exposure": {
+   "field": "exposure",
+   "count": 685,
+   "nulls": 0,
+   "min": 0.0,
+   "max": 99.246,
+   "mean": 20.2114598540146,
+   "sum": 13844.85,
+   "p25": 2.112,
+   "p50": 9.995,
+   "p75": 34.689,
+   "p95": 65.30219999999998
+  },
+  "resistance": {
+   "field": "resistance",
+   "count": 685,
+   "nulls": 0,
+   "min": 2.453,
+   "max": 76.529,
+   "mean": 29.392223357664232,
+   "sum": 20133.673,
+   "p25": 14.688,
+   "p50": 27.51,
+   "p75": 36.487,
+   "p95": 65.22339999999998
+  }
+ },
+ "histograms": {
+  "ndvi_loss": [
+   {
+    "from": -0.07641,
+    "to": -0.067821,
+    "mid": -0.072116,
+    "count": 5
+   },
+   {
+    "from": -0.067821,
+    "to": -0.059232,
+    "mid": -0.063527,
+    "count": 5
+   },
+   {
+    "from": -0.059232,
+    "to": -0.050643,
+    "mid": -0.054938,
+    "count": 7
+   },
+   {
+    "from": -0.050643,
+    "to": -0.042054,
+    "mid": -0.046349,
+    "count": 19
+   },
+   {
+    "from": -0.042054,
+    "to": -0.033465,
+    "mid": -0.03776,
+    "count": 35
+   },
+   {
+    "from": -0.033465,
+    "to": -0.024876,
+    "mid": -0.029171,
+    "count": 40
+   },
+   {
+    "from": -0.024876,
+    "to": -0.016287,
+    "mid": -0.020582,
+    "count": 61
+   },
+   {
+    "from": -0.016287,
+    "to": -0.007698,
+    "mid": -0.011993,
+    "count": 91
+   },
+   {
+    "from": -0.007698,
+    "to": 0.000891,
+    "mid": -0.003404,
+    "count": 101
+   },
+   {
+    "from": 0.000891,
+    "to": 0.00948,
+    "mid": 0.005185,
+    "count": 80
+   },
+   {
+    "from": 0.00948,
+    "to": 0.018068,
+    "mid": 0.013774,
+    "count": 60
+   },
+   {
+    "from": 0.018068,
+    "to": 0.026657,
+    "mid": 0.022363,
+    "count": 49
+   },
+   {
+    "from": 0.026657,
+    "to": 0.035246,
+    "mid": 0.030952,
+    "count": 37
+   },
+   {
+    "from": 0.035246,
+    "to": 0.043835,
+    "mid": 0.039541,
+    "count": 26
+   },
+   {
+    "from": 0.043835,
+    "to": 0.052424,
+    "mid": 0.04813,
+    "count": 18
+   },
+   {
+    "from": 0.052424,
+    "to": 0.061013,
+    "mid": 0.056719,
+    "count": 10
+   },
+   {
+    "from": 0.061013,
+    "to": 0.069602,
+    "mid": 0.065308,
+    "count": 7
+   },
+   {
+    "from": 0.069602,
+    "to": 0.078191,
+    "mid": 0.073897,
+    "count": 11
+   },
+   {
+    "from": 0.078191,
+    "to": 0.08678,
+    "mid": 0.082486,
+    "count": 6
+   },
+   {
+    "from": 0.08678,
+    "to": 0.095369,
+    "mid": 0.091075,
+    "count": 4
+   },
+   {
+    "from": 0.095369,
+    "to": 0.103958,
+    "mid": 0.099664,
+    "count": 1
+   },
+   {
+    "from": 0.103958,
+    "to": 0.112547,
+    "mid": 0.108253,
+    "count": 3
+   },
+   {
+    "from": 0.112547,
+    "to": 0.121136,
+    "mid": 0.116842,
+    "count": 3
+   },
+   {
+    "from": 0.121136,
+    "to": 0.129725,
+    "mid": 0.125431,
+    "count": 2
+   }
+  ],
+  "exposure": [
+   {
+    "from": 0.0,
+    "to": 4.9623,
+    "mid": 2.48115,
+    "count": 270
+   },
+   {
+    "from": 4.9623,
+    "to": 9.9246,
+    "mid": 7.44345,
+    "count": 72
+   },
+   {
+    "from": 9.9246,
+    "to": 14.8869,
+    "mid": 12.40575,
+    "count": 52
+   },
+   {
+    "from": 14.8869,
+    "to": 19.8492,
+    "mid": 17.36805,
+    "count": 51
+   },
+   {
+    "from": 19.8492,
+    "to": 24.8115,
+    "mid": 22.33035,
+    "count": 28
+   },
+   {
+    "from": 24.8115,
+    "to": 29.7738,
+    "mid": 27.29265,
+    "count": 21
+   },
+   {
+    "from": 29.7738,
+    "to": 34.7361,
+    "mid": 32.25495,
+    "count": 20
+   },
+   {
+    "from": 34.7361,
+    "to": 39.6984,
+    "mid": 37.21725,
+    "count": 21
+   },
+   {
+    "from": 39.6984,
+    "to": 44.6607,
+    "mid": 42.17955,
+    "count": 26
+   },
+   {
+    "from": 44.6607,
+    "to": 49.623,
+    "mid": 47.14185,
+    "count": 21
+   },
+   {
+    "from": 49.623,
+    "to": 54.5853,
+    "mid": 52.10415,
+    "count": 25
+   },
+   {
+    "from": 54.5853,
+    "to": 59.5476,
+    "mid": 57.06645,
+    "count": 23
+   },
+   {
+    "from": 59.5476,
+    "to": 64.5099,
+    "mid": 62.02875,
+    "count": 19
+   },
+   {
+    "from": 64.5099,
+    "to": 69.4722,
+    "mid": 66.99105,
+    "count": 7
+   },
+   {
+    "from": 69.4722,
+    "to": 74.4345,
+    "mid": 71.95335,
+    "count": 12
+   },
+   {
+    "from": 74.4345,
+    "to": 79.3968,
+    "mid": 76.91565,
+    "count": 3
+   },
+   {
+    "from": 79.3968,
+    "to": 84.3591,
+    "mid": 81.87795,
+    "count": 5
+   },
+   {
+    "from": 84.3591,
+    "to": 89.3214,
+    "mid": 86.84025,
+    "count": 3
+   },
+   {
+    "from": 89.3214,
+    "to": 94.2837,
+    "mid": 91.80255,
+    "count": 4
+   },
+   {
+    "from": 94.2837,
+    "to": 99.246,
+    "mid": 96.76485,
+    "count": 2
+   }
+  ],
+  "interface": [
+   {
+    "from": 0.0,
+    "to": 0.049934,
+    "mid": 0.024967,
+    "count": 413
+   },
+   {
+    "from": 0.049934,
+    "to": 0.099867,
+    "mid": 0.0749,
+    "count": 27
+   },
+   {
+    "from": 0.099867,
+    "to": 0.149801,
+    "mid": 0.124834,
+    "count": 21
+   },
+   {
+    "from": 0.149801,
+    "to": 0.199735,
+    "mid": 0.174768,
+    "count": 20
+   },
+   {
+    "from": 0.199735,
+    "to": 0.249668,
+    "mid": 0.224701,
+    "count": 13
+   },
+   {
+    "from": 0.249668,
+    "to": 0.299602,
+    "mid": 0.274635,
+    "count": 13
+   },
+   {
+    "from": 0.299602,
+    "to": 0.349536,
+    "mid": 0.324569,
+    "count": 11
+   },
+   {
+    "from": 0.349536,
+    "to": 0.399469,
+    "mid": 0.374502,
+    "count": 13
+   },
+   {
+    "from": 0.399469,
+    "to": 0.449403,
+    "mid": 0.424436,
+    "count": 12
+   },
+   {
+    "from": 0.449403,
+    "to": 0.499337,
+    "mid": 0.47437,
+    "count": 14
+   },
+   {
+    "from": 0.499337,
+    "to": 0.54927,
+    "mid": 0.524303,
+    "count": 14
+   },
+   {
+    "from": 0.54927,
+    "to": 0.599204,
+    "mid": 0.574237,
+    "count": 15
+   },
+   {
+    "from": 0.599204,
+    "to": 0.649137,
+    "mid": 0.624171,
+    "count": 15
+   },
+   {
+    "from": 0.649137,
+    "to": 0.699071,
+    "mid": 0.674104,
+    "count": 14
+   },
+   {
+    "from": 0.699071,
+    "to": 0.749005,
+    "mid": 0.724038,
+    "count": 12
+   },
+   {
+    "from": 0.749005,
+    "to": 0.798938,
+    "mid": 0.773972,
+    "count": 11
+   },
+   {
+    "from": 0.798938,
+    "to": 0.848872,
+    "mid": 0.823905,
+    "count": 14
+   },
+   {
+    "from": 0.848872,
+    "to": 0.898806,
+    "mid": 0.873839,
+    "count": 15
+   },
+   {
+    "from": 0.898806,
+    "to": 0.948739,
+    "mid": 0.923773,
+    "count": 11
+   },
+   {
+    "from": 0.948739,
+    "to": 0.998673,
+    "mid": 0.973706,
+    "count": 7
+   }
+  ]
+ },
+ "tier_counts": {
+  "green": 486,
+  "yellow": 123,
+  "orange": 55,
+  "red": 21
+ },
+ "tier_cutoffs": {
+  "red": 72.913,
+  "orange": 55.344,
+  "yellow": 27.283,
+  "percentiles": {
+   "red": 97.0,
+   "orange": 89.0,
+   "yellow": 71.0
+  }
+ },
+ "thresholds": {
+  "tier_red_pct": 97.0,
+  "tier_orange_pct": 89.0,
+  "tier_yellow_pct": 71.0,
+  "habitat_ndvi_loss": 0.05,
+  "ndvi_loss_scale": 0.08,
+  "people_scale": 25000.0,
+  "weight_interface": 0.4,
+  "weight_habitat": 0.35,
+  "weight_people": 0.25
+ },
+ "triggers": {
+  "habitat": {
+   "fired": 51,
+   "no_data": 4,
+   "threshold": 0.05
+  },
+  "presence": {
+   "fired": null,
+   "status": "pending"
+  },
+  "reports": {
+   "fired": null,
+   "status": "pending"
+  }
+ },
+ "null_ndvi_cells": [
+  "C041",
+  "C060",
+  "C200",
+  "C325"
+ ],
+ "null_ndvi_detail": [
+  {
+   "cell_id": "C041",
+   "grid_ref": "273/2118",
+   "lat": 19.147096,
+   "lon": 72.84648,
+   "forest": 0.073841841251107,
+   "builtup": 0.88853644142815,
+   "people": 25196.901225565307,
+   "nearest_locality": "Goregaon",
+   "nearest_locality_km": 2.23,
+   "reason": "built over",
+   "evidence": "89% built-up with 7% tree cover. Too little prior vegetation survives the step-4 mask to leave a valid pixel."
+  },
+  {
+   "cell_id": "C060",
+   "grid_ref": "280/2119",
+   "lat": 19.156895,
+   "lon": 72.912888,
+   "forest": 0.0,
+   "builtup": 0.0,
+   "people": 0.0,
+   "nearest_locality": "Film City",
+   "nearest_locality_km": 2.37,
+   "reason": "open water",
+   "evidence": "No forest, no built-up and no population recorded: the cell is water, so there was never vegetation here to lose."
+  },
+  {
+   "cell_id": "C200",
+   "grid_ref": "275/2129",
+   "lat": 19.24666,
+   "lon": 72.864204,
+   "forest": 0.11867030294096,
+   "builtup": 0.862534090071497,
+   "people": 39695.06905410147,
+   "nearest_locality": "Dahisar",
+   "nearest_locality_km": 1.26,
+   "reason": "built over",
+   "evidence": "86% built-up with 12% tree cover. Too little prior vegetation survives the step-4 mask to leave a valid pixel."
+  },
+  {
+   "cell_id": "C325",
+   "grid_ref": "276/2137",
+   "lat": 19.31902,
+   "lon": 72.872779,
+   "forest": 0.0,
+   "builtup": 0.0,
+   "people": 0.0,
+   "nearest_locality": "Kashimira",
+   "nearest_locality_km": 3.01,
+   "reason": "open water",
+   "evidence": "No forest, no built-up and no population recorded: the cell is water, so there was never vegetation here to lose."
+  }
+ ],
+ "layers": [
+  {
+   "key": "grid",
+   "label": "1 km cell grid",
+   "status": "live",
+   "source": "NETRA register spine, 685 cells, EPSG:32643",
+   "detail": "Reprojected to EPSG:4326 by the NETRA pipeline. Clipped to SGNP, Tungareshwar WLS, Aarey and Film City with a 2 km buffer.",
+   "limitation": "Grid buffer 2 km. Documented leopard movement up to 9 km. Two of four documented events fall outside the current extent."
+  },
+  {
+   "key": "ndvi_loss",
+   "label": "NDVI habitat change",
+   "status": "live",
+   "source": "Sentinel-2 L2A via Google Earth Engine, dry season 2022/23 to 2025/26",
+   "detail": "Cloud-masked median composites, differenced, masked to prior vegetation, averaged into cells. 4 cells have no measurement and stay null."
+  },
+  {
+   "key": "population",
+   "label": "Population",
+   "status": "live",
+   "source": "WorldPop India 2020, 100 m constrained (ind_ppp_2020)",
+   "detail": "Cell mean persons per 100 m pixel, scaled to persons per km\u00b2."
+  },
+  {
+   "key": "landcover",
+   "label": "Forest and built-up share",
+   "status": "live",
+   "source": "ESA WorldCover 10 m (class 10 tree cover, class 50 built-up)",
+   "detail": "Areal share per cell."
+  },
+  {
+   "key": "slope",
+   "label": "Slope",
+   "status": "live",
+   "source": "SRTM 30 m digital elevation model",
+   "detail": "Cell mean slope in degrees."
+  },
+  {
+   "key": "protected_areas",
+   "label": "Protected area boundaries",
+   "status": "live",
+   "source": "WDPA / WDOECM November 2026 public release, India",
+   "detail": "SGNP and Tungareshwar WLS extents."
+  },
+  {
+   "key": "incidents_documented",
+   "label": "Documented interaction events",
+   "status": "live",
+   "source": "WCS-India and Maharashtra Forest Department, 'Living with Leopards: a two-year report (2023-2025)'",
+   "detail": "Four events published in the two-year report. These are the validation set, not a complete incident history."
+  },
+  {
+   "key": "camera_traps",
+   "label": "Camera trap presence per cell",
+   "status": "pending",
+   "source": "Maharashtra Forest Department / WCS-India",
+   "detail": "Requires a data-sharing agreement. Station locations for a protected species are deliberately not published, and NETRA does not estimate them.",
+   "blocker": "Data-sharing agreement"
+  },
+  {
+   "key": "attack_records",
+   "label": "Attack and ex-gratia compensation records",
+   "status": "pending",
+   "source": "Maharashtra Forest Department",
+   "detail": "Requires an RTI application. Not published anywhere.",
+   "blocker": "RTI application"
+  },
+  {
+   "key": "citizen_reports",
+   "label": "Citizen reports",
+   "status": "pending",
+   "source": "NETRA intake (WhatsApp and web form)",
+   "detail": "The intake and verification queue are built and operational; the register holds only what operators actually submit. Nothing is seeded.",
+   "blocker": "Field deployment"
+  }
+ ],
+ "escalation_rule": "A cell escalates when 2 of 3 triggers fire. Asymmetry rule: a cell must not go red on habitat loss and citizen reports alone, without at least one camera confirmation or volunteer-verified sighting. With 1 of 3 triggers live, NETRA ranks by exposure and holds escalation.",
+ "baseline": "NETRA_register_spine",
+ "grid_extent": {
+  "buffer_km": 2.0,
+  "documented_movement_km": 9.0,
+  "limitation": "Grid buffer 2 km. Documented leopard movement up to 9 km. Two of four documented events fall outside the current extent.",
+  "detail": "Gorai-Uttan (March 2023) lies 6.3 km beyond the western edge and Vasai Fort (March 2024) 5.0 km beyond it. Widening the buffer to cover documented movement is a data-production step, not an application change: the pipeline reads whatever register spine it is given and re-derives every metric from it."
+ },
+ "incident_neighbourhood_km": 2.0
+}
