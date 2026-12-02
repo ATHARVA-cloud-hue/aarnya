@@ -106,7 +106,7 @@ for (const routePath of ROUTES) {
   // A tile failure logs a warning, not an error. Anything that reaches the
   // console as an error, or an unrendered main, is a real failure.
   const real = errors.filter(
-    (e) => !/WebGL|SwiftShader|GPU stall|Failed to load resource|net::ERR|AbortError|NETRA API/i.test(e),
+    (e) => !/WebGL|SwiftShader|GPU stall|Failed to load resource|net::ERR|AbortError|Aarnya API/i.test(e),
   );
 
   // Proof, not inference: capture one map route so the cells can be seen

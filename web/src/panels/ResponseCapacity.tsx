@@ -10,7 +10,7 @@ import { StatusChip } from '@/components/ui';
  * The argument this panel makes: Maharashtra already funds the human half of
  * the response. Junnar Forest Division runs around 400 Primary Rescue Team
  * members and reunited 185 leopard cubs with their mothers over five years.
- * NETRA does not replace the rescuers -- it tells them where to be, twenty
+ * Aarnya does not replace the rescuers -- it tells them where to be, twenty
  * minutes earlier.
  */
 
@@ -52,7 +52,7 @@ export function ResponseCapacity({ reference, channels, apiOffline }: Props) {
       </div>
 
       <p className="shrink-0 border-l-2 border-forest/50 pl-2 text-2xs leading-snug text-muted">
-        Maharashtra already funds the human half of the response. NETRA does
+        Maharashtra already funds the human half of the response. Aarnya does
         not replace the rescuers — it tells them where to be, twenty minutes
         earlier.
       </p>
@@ -113,7 +113,7 @@ export function ResponseCapacity({ reference, channels, apiOffline }: Props) {
         <p className="mt-1.5 text-2xs leading-snug text-dim">
           No credentials are committed. With no provider configured, dispatch
           falls back to a <span className="num text-muted">wa.me</span> deep
-          link, which an operator reviews and sends by hand — so NETRA never
+          link, which an operator reviews and sends by hand — so Aarnya never
           claims a delivery that did not happen.
         </p>
       </div>

@@ -1,4 +1,4 @@
-# Project NETRA
+# Aarnya
 
 Ecological intelligence for the Maharashtra Forest Department: early detection
 of habitat loss and human–leopard interaction risk across Sanjay Gandhi
@@ -255,7 +255,7 @@ netra/
 └─ tests/              # pytest, pipeline invariants
 ```
 
-`pipeline/reference.py` is the single source of truth for every figure NETRA
+`pipeline/reference.py` is the single source of truth for every figure Aarnya
 shows that is not computed from the exports. It is serialised to
 `web/public/data/reference.json`, so the UI never holds a second, drifting copy
 of a sourced number and each fact carries its citation.
@@ -272,7 +272,7 @@ officer:
   camera-trap presence, attack and compensation records, citizen reports —
   these need a data-sharing agreement or an RTI application and are published
   nowhere.
-- **Only 1 of 3 escalation triggers is live.** The rule needs 2 of 3, so NETRA
+- **Only 1 of 3 escalation triggers is live.** The rule needs 2 of 3, so Aarnya
   **holds escalation** and ranks by exposure instead. This is displayed as the
   deliberate design choice it is, not hidden.
 - **Nulls stay null.** Four cells have no NDVI measurement. They render as
@@ -340,7 +340,7 @@ low:
 
 The Aarey biogas-pit coordinate falls in a cell that is 98% tree cover —
 forest interior — while the flagged interface cells are its immediate
-neighbours. NETRA reports **both** figures and does not claim exact-cell
+neighbours. Aarnya reports **both** figures and does not claim exact-cell
 alignment. A leopard ranges kilometres, so the neighbourhood, not the 1 km
 cell, is the right unit of analysis.
 
@@ -373,7 +373,7 @@ the UI: 97th → Priority, 89th → Elevated, 71st → Watch, else Normal.
 ## Basemap
 
 MapLibre GL with **OpenFreeMap** vector tiles — no API key, no account. The
-basemap layers are authored in the NETRA palette so they read as context and
+basemap layers are authored in the Aarnya palette so they read as context and
 never compete with the tier colours.
 
 The map's style starts as a flat dark canvas with **no network dependency**, so

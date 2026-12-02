@@ -128,14 +128,14 @@ export function Timeline() {
             <span className="flex items-center gap-2 text-2xs text-dim">
               <span className="flex items-center gap-1">
                 <span
-                  className="inline-block h-2 w-2 rounded-full bg-[#E9F0EA]"
+                  className="inline-block h-2 w-2 rounded-full bg-[#273528]"
                   aria-hidden
                 />
                 in grid
               </span>
               <span className="flex items-center gap-1">
                 <span
-                  className="inline-block h-2 w-2 rounded-full border border-[#E9F0EA] opacity-50"
+                  className="inline-block h-2 w-2 rounded-full border border-[#273528] opacity-50"
                   aria-hidden
                 />
                 outside
@@ -192,7 +192,7 @@ export function Timeline() {
 
                 <div className="border border-line-2 bg-panel-2/60 px-2 py-1.5">
                   <div className="text-2xs font-semibold uppercase tracking-wider text-muted">
-                    What NETRA does not claim
+                    What Aarnya does not claim
                   </div>
                   <p className="mt-0.5 text-2xs leading-relaxed text-muted">
                     That these events happened in the cells it ranks highest.

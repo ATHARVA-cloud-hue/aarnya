@@ -1,4 +1,4 @@
-# NETRA — two-minute demo script
+# Aarnya — two-minute demo script
 
 Six screens, roughly twenty seconds each. The order builds one argument:
 *here is the problem, here is what we can honestly say about it, here is what
@@ -49,7 +49,7 @@ activity. The ORANGE draft you compose in step 4 will be the first entry.
 
 ## 0:20 — `/forecast` · the honest model
 
-> "Before I show you what NETRA predicts, I want to show you what it cannot."
+> "Before I show you what Aarnya predicts, I want to show you what it cannot."
 
 **Point at the banner:** *Explanatory driver model · not yet predictive ·
 needs multi-year panel.*
@@ -90,7 +90,7 @@ the odds of a loss event by **0.03**. Steep ground resists clearing.
   verified reports: **no data, pending**.
 
 > "Note what it does *not* do. Two of three triggers have no data, so the rule
-> says hold. NETRA ranks this cell by exposure and refuses to escalate it. A
+> says hold. Aarnya ranks this cell by exposure and refuses to escalate it. A
 > system that escalated on one trigger would be a system people learn to
 > ignore."
 
@@ -108,7 +108,7 @@ The composer opens with **C228** already selected.
 > look for it. Keep children indoors.*
 
 > "That wording was written to keep people indoors rather than draw a crowd.
-> If NETRA screams every time a leopard appears, you create crowds, crowds
+> If Aarnya screams every time a leopard appears, you create crowds, crowds
 > create panic, and mobs are what actually get people and leopards killed."
 
 **Click:** **Create draft** → the confirm panel appears → **the dispatch
@@ -124,7 +124,7 @@ four recipient groups.
 
 > "Not 'sent'. Prepared. No WhatsApp credentials are committed to this
 > repository, so it falls back to a deep link an operator reviews and sends by
-> hand — and NETRA never claims a delivery that did not happen. The dispatch
+> hand — and Aarnya never claims a delivery that did not happen. The dispatch
 > is now in the audit trail with its timestamp, tier, cell, channel and
 > operator."
 
@@ -132,7 +132,7 @@ four recipient groups.
 
 ## 1:20 — `/timeline` · validation
 
-> "Four interactions are documented in the WCS two-year report. Here is NETRA
+> "Four interactions are documented in the WCS two-year report. Here is Aarnya
 > checked against all four, including the two that embarrass it."
 
 **Point at the banner:** *Grid buffer 2 km. Documented leopard movement up to
@@ -180,7 +180,7 @@ attached — a data-sharing agreement, an RTI application, a field deployment.
 | | |
 |---|---|
 | Tamil Nadu AI leopard alert system | **₹7.24 crore** |
-| NETRA pilot | **₹40–65 lakh** |
+| Aarnya pilot | **₹40–65 lakh** |
 | Satellite imagery, MegaDetector, EarthRanger | **₹0** |
 | LoRaWAN telemetry | no SIM, no monthly bill |
 
@@ -193,7 +193,7 @@ attached — a data-sharing agreement, an RTI application, a field deployment.
 
 ## Closing line
 
-> "NETRA tells you where the city is pressing hardest on the park, ranks 685
+> "Aarnya tells you where the city is pressing hardest on the park, ranks 685
 > square kilometres so twelve people know where to stand, and is honest about
 > the two thirds of its own evidence base it does not yet have."
 

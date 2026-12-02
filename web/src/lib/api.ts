@@ -27,7 +27,7 @@ export class ApiError extends Error {
 export class ApiUnreachable extends Error {
   constructor(readonly reason: unknown) {
     super(
-      'The NETRA API is not reachable. Start it with: ' +
+      'The Aarnya API is not reachable. Start it with: ' +
         'python -m uvicorn api.main:app --port 8000',
     );
     this.name = 'ApiUnreachable';

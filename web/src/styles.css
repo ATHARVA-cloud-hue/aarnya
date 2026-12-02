@@ -3,13 +3,13 @@
 @tailwind utilities;
 
 /*
- * NETRA design system, build brief section 7.
+ * Aarnya design system, build brief section 7.
  * Flat surfaces. No gradients, no shadows, no glows.
  */
 
 @layer base {
   :root {
-    color-scheme: dark;
+    color-scheme: light;
   }
 
   html,
@@ -46,7 +46,7 @@
   }
 
   * {
-    scrollbar-color: #24402e #101c15;
+    scrollbar-color: #c2b088 #e4dac6;
     scrollbar-width: thin;
   }
 
@@ -82,16 +82,18 @@
 }
 
 /*
- * MapLibre overrides: the default control chrome is light and rounded, which
- * fights the operations-room theme.
+ * MapLibre overrides: the default control chrome is rounded and shadowed,
+ * which fights the flat operations-room theme. The chrome is tinted to the
+ * beige panel surface so it reads as part of the console rather than as a
+ * widget dropped on top of it.
  */
 .maplibregl-map {
   font-family: inherit;
 }
 
 .maplibregl-ctrl-group {
-  background: #13211a !important;
-  border: 1px solid #24402e !important;
+  background: #f7f2e8 !important;
+  border: 1px solid #d6c9af !important;
   border-radius: 0 !important;
   box-shadow: none !important;
 }
@@ -102,18 +104,23 @@
 }
 
 .maplibregl-ctrl-group button + button {
-  border-top: 1px solid #24402e !important;
+  border-top: 1px solid #d6c9af !important;
 }
 
 .maplibregl-ctrl-group button .maplibregl-ctrl-icon {
-  filter: invert(88%) sepia(8%) saturate(260%) hue-rotate(78deg);
+  /*
+   * MapLibre ships dark control glyphs, which is what the light chrome
+   * wants. The dark theme inverted them to near-white; here the filter only
+   * tints them toward the deep forest green of `text`.
+   */
+  filter: invert(14%) sepia(18%) saturate(420%) hue-rotate(75deg);
 }
 
 .maplibregl-ctrl-scale {
-  background: rgba(19, 33, 26, 0.86) !important;
-  border: 1px solid #24402e !important;
+  background: rgba(247, 242, 232, 0.9) !important;
+  border: 1px solid #d6c9af !important;
   border-top: none !important;
-  color: #8ca394 !important;
+  color: #5a6a54 !important;
   font-family: 'JetBrains Mono', ui-monospace, monospace !important;
   font-size: 10px !important;
   border-radius: 0 !important;
@@ -121,13 +128,13 @@
 }
 
 .maplibregl-ctrl-attrib {
-  background: rgba(11, 20, 16, 0.78) !important;
+  background: rgba(237, 230, 214, 0.82) !important;
   border-radius: 0 !important;
 }
 
 .maplibregl-ctrl-attrib a,
 .maplibregl-ctrl-attrib {
-  color: #62796b !important;
+  color: #5a6a54 !important;
   font-size: 9px !important;
 }
 

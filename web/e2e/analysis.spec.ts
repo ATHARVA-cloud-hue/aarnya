@@ -147,7 +147,7 @@ test.describe('/timeline', () => {
       ).toBeVisible();
     }
 
-    await expect(page.getByText('What NETRA does not claim')).toBeVisible();
+    await expect(page.getByText('What Aarnya does not claim')).toBeVisible();
     await expect(
       page.getByText(/the neighbourhood — not the exact cell — is the right unit/i),
     ).toBeVisible();

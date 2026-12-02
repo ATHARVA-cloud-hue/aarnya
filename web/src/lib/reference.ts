@@ -7,7 +7,7 @@ import { DataError } from './data';
  * pipeline/reference.py.
  *
  * Keeping these on the Python side and serialising them means there is exactly
- * one copy of every figure NETRA shows, and each one travels with its
+ * one copy of every figure Aarnya shows, and each one travels with its
  * citation. Section 4 of the build brief: if a figure is not sourced and not
  * in the data, it does not go on screen.
  */

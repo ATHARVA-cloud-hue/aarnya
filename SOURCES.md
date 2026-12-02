@@ -1,6 +1,6 @@
 # Sources
 
-Every dataset, model and report NETRA uses, with its licence and citation.
+Every dataset, model and report Aarnya uses, with its licence and citation.
 
 Nothing in this project was purchased. Everything below is open data, open
 weights or an open platform, which is the point: a forest division should be
@@ -10,7 +10,7 @@ able to reproduce this work without a procurement cycle.
 
 ## 1. Primary dataset
 
-### NETRA register spine
+### Aarnya register spine
 
 | | |
 |---|---|
@@ -199,5 +199,5 @@ Stated explicitly, because their absence shapes several screens:
 | GPS-collar movement tracks | Research collaboration | `/corridors` |
 | Road and quarry layers | The Geofabrik extract, once joined to the grid | `/forecast`, `/corridors` |
 
-No figure anywhere in NETRA is derived from a dataset in this table. Where one
+No figure anywhere in Aarnya is derived from a dataset in this table. Where one
 would be needed, the screen says so.

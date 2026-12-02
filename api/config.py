@@ -3,7 +3,7 @@ API configuration.
 
 Credentials are read from the environment, optionally seeded from a local
 `.env` file that is never committed (build brief sections 9 and 13). Nothing
-here has a default that would make NETRA appear to have messaging credentials
+here has a default that would make Aarnya appear to have messaging credentials
 it does not have: if a provider is unconfigured, it reports itself
 unconfigured and the dispatch falls back to the deep link, which an operator
 sends by hand.

@@ -11,7 +11,7 @@ import type { CellProps } from '@/lib/schema';
 /**
  * /corridors -- modelled connectivity between the two forest blocks.
  *
- * The honesty line on this screen is sharp and narrow. NETRA may say:
+ * The honesty line on this screen is sharp and narrow. Aarnya may say:
  *
  *     "These cells are modelled as the lowest-resistance route."
  *

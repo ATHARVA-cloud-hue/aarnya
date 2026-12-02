@@ -1,5 +1,5 @@
 """
-NETRA data pipeline.
+Aarnya data pipeline.
 
 Reads the register spine shapefile (EPSG:32643), reprojects to EPSG:4326,
 computes the derived metrics from section 6 of the build brief, and writes:
@@ -897,7 +897,7 @@ def write_reference(cells: list[dict]) -> None:
     """
     Emit the sourced reference data as JSON for the frontend.
 
-    reference.py is the single source of truth for every figure NETRA puts on
+    reference.py is the single source of truth for every figure Aarnya puts on
     screen that is not computed from the exports. Serialising it here means
     the UI never carries a second, drifting copy of a sourced number, and
     every fact arrives with its citation attached.
@@ -1486,7 +1486,7 @@ def run(
     run_model: bool = True,
 ) -> int:
     _use_utf8_console()
-    print("NETRA pipeline")
+    print("Aarnya pipeline")
     print(f"  source: {source}")
     print(f"  spine:  {stem}")
 
@@ -1637,7 +1637,7 @@ def run(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        description="Ingest the NETRA register spine."
+        description="Ingest the Aarnya register spine."
     )
     parser.add_argument(
         "--source", type=Path, default=DEFAULT_SOURCE,

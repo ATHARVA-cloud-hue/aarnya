@@ -1,4 +1,4 @@
-# NETRA -- Python dependencies.
+# Aarnya -- Python dependencies.
 #
 # Deliberately short. The data pipeline (`pipeline/`) uses NOTHING outside the
 # standard library except NumPy, because Windows Application Control on the

@@ -582,7 +582,7 @@ function Offline({ error }: { error: unknown }) {
   return (
     <div className="flex h-full flex-col justify-center gap-1.5 text-center">
       <p className="text-2xs leading-snug text-amber">
-        The NETRA API is not running, so this panel is read-only.
+        The Aarnya API is not running, so this panel is read-only.
       </p>
       <p className="text-2xs leading-snug text-dim">{describeApiError(error)}</p>
       <p className="text-2xs leading-snug text-dim">

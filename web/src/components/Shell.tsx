@@ -23,7 +23,7 @@ export function Shell() {
           <Eye size={15} className="text-forest" aria-hidden />
           <div className="flex items-baseline gap-1.5">
             <span className="text-md font-bold tracking-[0.14em] text-text">
-              NETRA
+              Aarnya
             </span>
             <span className="hidden text-2xs uppercase tracking-wider text-dim lg:inline">
               Ecological Intelligence

@@ -8,7 +8,7 @@ import type { Layer, Meta } from '@/lib/schema';
 import type { Reference } from '@/lib/reference';
 
 /**
- * /method -- how NETRA works, where every number came from, and what it cost.
+ * /method -- how Aarnya works, where every number came from, and what it cost.
  *
  * This is the screen a sceptical officer reads before trusting any of the
  * others. It therefore states the uncomfortable things in the same type size
@@ -384,7 +384,7 @@ function Costs({ reference }: { reference: Reference }) {
         </div>
         <div className="min-w-0 border border-forest/40 bg-forest/5 px-2 py-1.5">
           <div className="truncate text-2xs uppercase tracking-wider text-forest">
-            NETRA pilot
+            Aarnya pilot
           </div>
           <div className="num mt-0.5 text-lg font-semibold leading-none text-forest">
             {low?.label}–{high?.label.replace(/^\D+/, '')}

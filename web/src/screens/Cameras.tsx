@@ -226,7 +226,7 @@ export function Cameras() {
                     </ol>
                     <p className="mt-1 text-2xs leading-snug text-dim">
                       Until all three hold, presence stays the second of three
-                      escalation triggers with no data — which is why NETRA
+                      escalation triggers with no data — which is why Aarnya
                       holds escalation and ranks by exposure instead.
                     </p>
                   </div>
@@ -338,7 +338,7 @@ function OfflineNote({ error }: { error: unknown }) {
   return (
     <div className="flex h-full flex-col justify-center gap-1.5 text-center">
       <p className="text-2xs leading-snug text-amber">
-        The NETRA API is not running, so the detector status cannot be read.
+        The Aarnya API is not running, so the detector status cannot be read.
       </p>
       <p className="text-2xs leading-snug text-dim">{describeApiError(error)}</p>
       <p className="text-2xs leading-snug text-dim">

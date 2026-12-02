@@ -31,7 +31,7 @@ export class ErrorBoundary extends Component<Props, State> {
   override componentDidCatch(error: Error, info: ErrorInfo): void {
     // Kept to console only: there is no telemetry endpoint in a system that
     // has not been granted one.
-    console.error(`[NETRA] ${this.props.label} failed`, error, info);
+    console.error(`[Aarnya] ${this.props.label} failed`, error, info);
   }
 
   private reset = (): void => {
@@ -75,7 +75,7 @@ export class ErrorBoundary extends Component<Props, State> {
             </h2>
           </div>
           <p className="mt-2 text-sm leading-relaxed text-muted">
-            NETRA caught the failure before it could take down the console.
+            Aarnya caught the failure before it could take down the console.
             Other screens remain available from the navigation.
           </p>
           <pre className="num mt-3 max-h-40 overflow-auto border border-line bg-bg p-2 text-xs leading-relaxed text-dim">

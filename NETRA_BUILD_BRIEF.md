@@ -1,4 +1,4 @@
-# PROJECT NETRA — BUILD BRIEF FOR CLAUDE CODE
+# PROJECT AARNYA — BUILD BRIEF FOR CLAUDE CODE
 
 **Read this entire file before writing a single line of code.**
 
@@ -92,7 +92,7 @@ legible at 1080p.
 
 ---
 
-## 2. THE SOLUTION — PROJECT NETRA
+## 2. THE SOLUTION — PROJECT Aarnya
 
 ### 2.1 Core thesis
 
@@ -136,7 +136,7 @@ reports alone without at least one camera confirmation or volunteer-verified sig
 Mumbai's leopards walk past people nightly without incident. The WCS report is
 explicit: allowing a leopard undisturbed passage often leads to natural resolution.
 
-> **If NETRA screams every time a leopard appears, you create crowds, crowds create
+> **If Aarnya screams every time a leopard appears, you create crowds, crowds create
 > panic, panic creates mobs, and mobs are what actually get people and leopards
 > killed. An over-alerting system is worse than no system.**
 
@@ -151,7 +151,7 @@ The app must *embody* this restraint, not just describe it.
 
 **Maharashtra already funds the human half.** Junnar Forest Division runs ~400 Primary
 Rescue Team members and reunited 185 leopard cubs with their mothers over five years.
-NETRA does not replace the rescuers — **it tells them where to be, twenty minutes earlier.**
+Aarnya does not replace the rescuers — **it tells them where to be, twenty minutes earlier.**
 
 ---
 
@@ -193,7 +193,7 @@ spike. Habitat loss is real and measurable; the attack history has a different c
 
 **Cost position**
 - Tamil Nadu's AI leopard alert system: **₹7.24 crore**
-- NETRA pilot: **₹40–65 lakh**
+- Aarnya pilot: **₹40–65 lakh**
 - Satellite imagery ₹0 · MegaDetector ₹0 · EarthRanger ₹0 · LoRaWAN: no SIM, no monthly bill
 
 ---
@@ -433,7 +433,7 @@ every dispatch to the audit trail.
 
 **YELLOW**
 ```
-NETRA · YELLOW — {locality} (cell {id})
+Aarnya · YELLOW — {locality} (cell {id})
 Leopard movement detected at a corridor pinch point heading toward settlement.
 Please keep watch and report any sighting. No public alert has been issued.
 — SGNP Control Room
@@ -441,7 +441,7 @@ Please keep watch and report any sighting. No public alert has been issued.
 
 **ORANGE**
 ```
-NETRA · ORANGE — {locality} (cell {id})
+Aarnya · ORANGE — {locality} (cell {id})
 A leopard has been detected near your area.
 
 Please:
@@ -457,7 +457,7 @@ danger — leopards usually move on by themselves.
 
 **RED**
 ```
-NETRA · RED — {locality} (cell {id})
+Aarnya · RED — {locality} (cell {id})
 A leopard is confined and a rescue is under way.
 
 PLEASE DO NOT GATHER AT THE SITE.

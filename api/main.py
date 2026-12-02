@@ -1,5 +1,5 @@
 """
-NETRA API.
+Aarnya API.
 
 Serves the register, composes and dispatches alerts, takes citizen reports,
 and holds the audit trail. SQLite underneath, written by the pipeline and
@@ -45,7 +45,7 @@ from .schemas import (
 )
 
 app = FastAPI(
-    title="NETRA API",
+    title="Aarnya API",
     version="1.0.0",
     description=(
         "Ecological intelligence for the Maharashtra Forest Department. "
@@ -115,7 +115,7 @@ def list_channels() -> dict:
         "auto_send": False,
         "policy": (
             "A human operator must confirm before any message goes out. "
-            "NETRA never auto-sends."
+            "Aarnya never auto-sends."
         ),
     }
 

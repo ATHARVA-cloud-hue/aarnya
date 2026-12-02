@@ -1,4 +1,4 @@
-# NETRA -- convenience targets.
+# Aarnya -- convenience targets.
 #
 # Windows does not ship `make`. Every target below is one or two plain
 # commands, and README.md lists them so the project can be built without it.

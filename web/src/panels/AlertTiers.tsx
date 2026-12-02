@@ -8,7 +8,7 @@ import type { Doctrine } from '@/lib/reference';
  * Alert tiers with live counts and one line of doctrine each.
  *
  * The counts are cell counts from the exposure distribution, not alerts
- * issued -- NETRA has dispatched nothing, and saying "21 red" must not read
+ * issued -- Aarnya has dispatched nothing, and saying "21 red" must not read
  * as "21 alerts sent". The header says so explicitly.
  */
 

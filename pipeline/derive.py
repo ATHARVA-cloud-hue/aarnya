@@ -129,7 +129,7 @@ def resistance_score(
     Built-up land is weighted highest because it is the hardest barrier for a
     leopard to cross; absent tree cover is next; steep ground is a real but
     milder cost. This is the input a circuit-theory solver would consume --
-    NETRA renders the surface and the pinch points it implies, and does not
+    Aarnya renders the surface and the pinch points it implies, and does not
     claim to have run Circuitscape.
     """
     if builtup is None or forest is None:

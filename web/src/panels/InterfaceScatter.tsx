@@ -62,7 +62,7 @@ export function InterfaceScatter({ cells }: Props) {
       <div className="min-h-0 flex-1">
         <ResponsiveContainer width="100%" height="100%">
           <ScatterChart margin={{ top: 8, right: 12, bottom: 20, left: 2 }}>
-            <CartesianGrid stroke="#24402E" strokeOpacity={0.5} />
+            <CartesianGrid stroke="#D6C9AF" strokeOpacity={0.5} />
 
             {/*
               forest + builtup = 1. Almost every cell sits on or just under
@@ -74,7 +74,7 @@ export function InterfaceScatter({ cells }: Props) {
                 { x: 0, y: 1 },
                 { x: 1, y: 0 },
               ]}
-              stroke="#2F5239"
+              stroke="#C2B088"
               strokeDasharray="3 3"
               strokeWidth={1}
               ifOverflow="extendDomain"
@@ -85,7 +85,7 @@ export function InterfaceScatter({ cells }: Props) {
                 { x: 0.5, y: 0 },
                 { x: 0.5, y: 1 },
               ]}
-              stroke="#D08A3C"
+              stroke="#905A19"
               strokeOpacity={0.35}
               strokeWidth={1}
             />
@@ -94,7 +94,7 @@ export function InterfaceScatter({ cells }: Props) {
                 { x: 0, y: 0.5 },
                 { x: 1, y: 0.5 },
               ]}
-              stroke="#D08A3C"
+              stroke="#905A19"
               strokeOpacity={0.35}
               strokeWidth={1}
             />
@@ -105,17 +105,17 @@ export function InterfaceScatter({ cells }: Props) {
               domain={[0, 1]}
               ticks={[0, 0.25, 0.5, 0.75, 1]}
               tickFormatter={(v: number) => `${Math.round(v * 100)}%`}
-              stroke="#62796B"
-              tick={{ fontSize: 10, fill: '#8CA394', fontFamily: 'JetBrains Mono' }}
-              tickLine={{ stroke: '#24402E' }}
-              axisLine={{ stroke: '#24402E' }}
+              stroke="#C2B088"
+              tick={{ fontSize: 10, fill: '#5A6A54', fontFamily: 'JetBrains Mono' }}
+              tickLine={{ stroke: '#D6C9AF' }}
+              axisLine={{ stroke: '#D6C9AF' }}
               label={{
                 value: 'BUILT-UP SHARE',
                 position: 'insideBottom',
                 offset: -12,
                 style: {
                   fontSize: 9,
-                  fill: '#62796B',
+                  fill: '#5A6A54',
                   letterSpacing: '0.1em',
                 },
               }}
@@ -126,10 +126,10 @@ export function InterfaceScatter({ cells }: Props) {
               domain={[0, 1]}
               ticks={[0, 0.25, 0.5, 0.75, 1]}
               tickFormatter={(v: number) => `${Math.round(v * 100)}%`}
-              stroke="#62796B"
-              tick={{ fontSize: 10, fill: '#8CA394', fontFamily: 'JetBrains Mono' }}
-              tickLine={{ stroke: '#24402E' }}
-              axisLine={{ stroke: '#24402E' }}
+              stroke="#C2B088"
+              tick={{ fontSize: 10, fill: '#5A6A54', fontFamily: 'JetBrains Mono' }}
+              tickLine={{ stroke: '#D6C9AF' }}
+              axisLine={{ stroke: '#D6C9AF' }}
               width={34}
               label={{
                 value: 'FOREST SHARE',
@@ -138,7 +138,7 @@ export function InterfaceScatter({ cells }: Props) {
                 offset: 14,
                 style: {
                   fontSize: 9,
-                  fill: '#62796B',
+                  fill: '#5A6A54',
                   letterSpacing: '0.1em',
                   textAnchor: 'middle',
                 },
@@ -147,7 +147,7 @@ export function InterfaceScatter({ cells }: Props) {
             <Tooltip
               content={<ScatterTooltip />}
               isAnimationActive={false}
-              cursor={{ stroke: '#2F5239', strokeDasharray: '2 2' }}
+              cursor={{ stroke: '#C2B088', strokeDasharray: '2 2' }}
             />
             <Scatter data={ordered} isAnimationActive={false}>
               {ordered.map((p) => (
@@ -156,7 +156,7 @@ export function InterfaceScatter({ cells }: Props) {
                   fill={TIER_COLOR[p.tier]}
                   fillOpacity={p.tier === 'green' ? 0.45 : 0.9}
                   r={p.tier === 'green' ? 1.9 : 3}
-                  stroke={p.tier === 'red' ? '#0B1410' : 'none'}
+                  stroke={p.tier === 'red' ? '#F7F2E8' : 'none'}
                   strokeWidth={p.tier === 'red' ? 0.6 : 0}
                 />
               ))}

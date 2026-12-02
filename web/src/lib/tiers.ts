@@ -7,10 +7,10 @@ import type { Tier } from './schema';
  */
 
 export const TIER_COLOR: Record<Tier, string> = {
-  green: '#3FA55F',
-  yellow: '#E3BC4A',
-  orange: '#E08A3C',
-  red: '#D6473C',
+  green: '#1F7A46',
+  yellow: '#8A6A05',
+  orange: '#B4511A',
+  red: '#BE2F23',
 };
 
 export const TIER_LABEL: Record<Tier, string> = {

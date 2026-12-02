@@ -1,5 +1,5 @@
 """
-NETRA -- habitat-loss driver model.
+Aarnya -- habitat-loss driver model.
 
 This reproduces the method of the reference implementation
 (`netra_model.py`, run against the same 685-cell spine) inside the project
@@ -1132,13 +1132,13 @@ def run(
 def main(argv: list[str] | None = None) -> int:
     import argparse
 
-    parser = argparse.ArgumentParser(description="NETRA habitat-loss driver model")
+    parser = argparse.ArgumentParser(description="Aarnya habitat-loss driver model")
     parser.add_argument("--geojson", type=Path, default=GEOJSON_PATH)
     parser.add_argument("--out", type=Path, default=FORECAST_PATH)
     parser.add_argument("--quiet", action="store_true")
     args = parser.parse_args(argv)
 
-    print("NETRA driver model")
+    print("Aarnya driver model")
     run(args.geojson, args.out, verbose=not args.quiet)
     return 0
 

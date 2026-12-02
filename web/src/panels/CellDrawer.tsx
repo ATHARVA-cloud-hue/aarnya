@@ -197,7 +197,7 @@ export function CellDrawer({
               </p>
               {!nearestIncident.in_grid ? (
                 <p className="mt-1 text-2xs leading-snug text-amber/90">
-                  This event falls outside the analysis grid, so NETRA does not
+                  This event falls outside the analysis grid, so Aarnya does not
                   score it.
                 </p>
               ) : null}

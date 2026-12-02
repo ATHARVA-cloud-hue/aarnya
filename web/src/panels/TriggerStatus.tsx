@@ -9,7 +9,7 @@ import type { TriggerDef } from '@/lib/reference';
  * Escalation triggers, with live/pending status per trigger.
  *
  * The honest headline of the whole system lives here: only 1 of 3 triggers is
- * live, the rule needs 2 of 3, and so NETRA holds escalation and ranks by
+ * live, the rule needs 2 of 3, and so Aarnya holds escalation and ranks by
  * exposure instead. Section 10 of the brief requires that to be displayed as
  * a deliberate design choice, because it is one.
  */
@@ -116,7 +116,7 @@ export function TriggerStatus({ triggers, meta, escalationRule }: Props) {
         <p className="mt-1 text-2xs leading-snug text-muted">
           Needs 2 of 3. Asymmetry rule: no cell goes red on habitat loss plus
           citizen reports alone, without a camera confirmation or a verified
-          sighting. NETRA ranks by exposure instead.
+          sighting. Aarnya ranks by exposure instead.
         </p>
       </div>
     </div>

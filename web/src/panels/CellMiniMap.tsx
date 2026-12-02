@@ -99,7 +99,7 @@ export function CellMiniMap({ cell, collection, span = 0.035 }: Props) {
               d={pathFor(feature.geometry.coordinates)}
               fill={TIER_COLOR[feature.properties.tier]}
               fillOpacity={isSubject ? 0.9 : 0.3}
-              stroke={isSubject ? '#E9F0EA' : '#0B1410'}
+              stroke={isSubject ? '#273528' : '#EDE6D6'}
               strokeWidth={isSubject ? 1.6 : 0.4}
             />
           );

@@ -159,7 +159,7 @@ export function AlertComposer({
             nobody is notified — there is no message to compose.
           </p>
           <p className="max-w-sm text-2xs leading-relaxed text-dim">
-            Silence is the correct response. If NETRA alerted on every
+            Silence is the correct response. If Aarnya alerted on every
             appearance, it would create the crowds that actually get people and
             leopards killed.
           </p>
@@ -259,7 +259,7 @@ export function AlertComposer({
               {!result ? (
                 <>
                   <p className="mt-1 text-2xs leading-snug text-muted">
-                    Nothing has been sent. NETRA never auto-sends; a named
+                    Nothing has been sent. Aarnya never auto-sends; a named
                     operator must authorise this message, and the dispatch is
                     written to the audit trail.
                   </p>

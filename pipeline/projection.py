@@ -10,7 +10,7 @@ Method: Snyder, *Map Projections -- A Working Manual* (USGS Professional Paper
 Within a single 6-degree UTM zone the truncated series are accurate to a few
 millimetres -- far beyond what a 1 km analysis grid needs.
 
-The NETRA register spine is EPSG:32643 (WGS 84 / UTM zone 43N), so the default
+The Aarnya register spine is EPSG:32643 (WGS 84 / UTM zone 43N), so the default
 zone is 43. ``selftest()`` checks the implementation round-trips and agrees
 with independently known control points before the pipeline relies on it.
 """
@@ -208,7 +208,7 @@ def selftest() -> None:
        about 0.5 mm. That bound is the truncation limit of Snyder's
        sixth-order series, not a defect; the grid cells are 1 km across.
     2. Control points -- the exact structural identities of the zone (origin
-       and central meridian), plus the corners of the NETRA register grid,
+       and central meridian), plus the corners of the Aarnya register grid,
        whose WGS84 bounding box the build brief states independently.
 
     Raises ``AssertionError`` on failure.

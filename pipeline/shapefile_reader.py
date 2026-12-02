@@ -8,7 +8,7 @@ Application Control policy`). That is a system security policy and is not ours
 to bypass, so the ingest is implemented against the published file-format
 specifications using only the standard library.
 
-Supported subset -- exactly what the NETRA exports contain:
+Supported subset -- exactly what the Aarnya exports contain:
   * .shp shape type 5 (Polygon), single and multi part, with holes
   * .dbf version 3, field types N (numeric), F (float), C (character),
     L (logical), D (date-as-text)
@@ -228,7 +228,7 @@ def read_dbf(path: str | Path) -> tuple[list[DbfField], list[dict[str, Any]]]:
     Read a .dbf table.
 
     Returns the field definitions and one dict per live (non-deleted) record.
-    Blank numeric cells become ``None`` -- the NETRA grid has four cells with no
+    Blank numeric cells become ``None`` -- the Aarnya grid has four cells with no
     NDVI measurement and the brief is explicit that those stay null and are
     never coerced to 0.
     """

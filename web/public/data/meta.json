@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:23:23+00:00",
+ "generated_at": "2026-12-02T05:01:00+00:00",
  "cell_count": 685,
  "source_crs": "EPSG:32643",
  "target_crs": "EPSG:4326",
@@ -634,8 +634,8 @@
    "key": "grid",
    "label": "1 km cell grid",
    "status": "live",
-   "source": "NETRA register spine, 685 cells, EPSG:32643",
-   "detail": "Reprojected to EPSG:4326 by the NETRA pipeline. Clipped to SGNP, Tungareshwar WLS, Aarey and Film City with a 2 km buffer.",
+   "source": "Aarnya register spine, 685 cells, EPSG:32643",
+   "detail": "Reprojected to EPSG:4326 by the Aarnya pipeline. Clipped to SGNP, Tungareshwar WLS, Aarey and Film City with a 2 km buffer.",
    "limitation": "Grid buffer 2 km. Documented leopard movement up to 9 km. Two of four documented events fall outside the current extent."
   },
   {
@@ -685,7 +685,7 @@
    "label": "Camera trap presence per cell",
    "status": "pending",
    "source": "Maharashtra Forest Department / WCS-India",
-   "detail": "Requires a data-sharing agreement. Station locations for a protected species are deliberately not published, and NETRA does not estimate them.",
+   "detail": "Requires a data-sharing agreement. Station locations for a protected species are deliberately not published, and Aarnya does not estimate them.",
    "blocker": "Data-sharing agreement"
   },
   {
@@ -700,12 +700,12 @@
    "key": "citizen_reports",
    "label": "Citizen reports",
    "status": "pending",
-   "source": "NETRA intake (WhatsApp and web form)",
+   "source": "Aarnya intake (WhatsApp and web form)",
    "detail": "The intake and verification queue are built and operational; the register holds only what operators actually submit. Nothing is seeded.",
    "blocker": "Field deployment"
   }
  ],
- "escalation_rule": "A cell escalates when 2 of 3 triggers fire. Asymmetry rule: a cell must not go red on habitat loss and citizen reports alone, without at least one camera confirmation or volunteer-verified sighting. With 1 of 3 triggers live, NETRA ranks by exposure and holds escalation.",
+ "escalation_rule": "A cell escalates when 2 of 3 triggers fire. Asymmetry rule: a cell must not go red on habitat loss and citizen reports alone, without at least one camera confirmation or volunteer-verified sighting. With 1 of 3 triggers live, Aarnya ranks by exposure and holds escalation.",
  "baseline": "NETRA_register_spine",
  "grid_extent": {
   "buffer_km": 2.0,

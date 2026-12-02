@@ -443,7 +443,7 @@ def test_db_locates_documented_incidents_against_the_grid(db):
         assert r["nearest_cell_tier"] in derive.TIER_ORDER
     # Both out-of-grid sites sit 5-7 km beyond the grid edge. The grid was
     # clipped to the protected areas plus a 2 km buffer, and these two events
-    # happened outside that buffer -- a real limitation NETRA states on
+    # happened outside that buffer -- a real limitation Aarnya states on
     # /timeline rather than papering over.
     by_place = {r["place"]: r for r in rows}
     assert 6.0 < by_place["Gorai-Uttan"]["nearest_cell_km"] < 7.0

@@ -1,5 +1,5 @@
 """
-NETRA -- modelled connectivity between SGNP and Tungareshwar.
+Aarnya -- modelled connectivity between SGNP and Tungareshwar.
 
 WHAT THIS IS
 ------------
@@ -27,7 +27,7 @@ It does not support "leopards use this route". The two statements look alike
 and are not, and every label this module emits says which one it is.
 
 A real connectivity product would be a circuit-theory surface (Circuitscape,
-Omniscape) validated against movement data. NETRA renders the resistance
+Omniscape) validated against movement data. Aarnya renders the resistance
 surface and the pinch points it implies, and says so.
 
 WHAT IS MISSING, AND IT MATTERS
@@ -501,12 +501,12 @@ def run(
 def main(argv: list[str] | None = None) -> int:
     import argparse
 
-    parser = argparse.ArgumentParser(description="NETRA modelled connectivity")
+    parser = argparse.ArgumentParser(description="Aarnya modelled connectivity")
     parser.add_argument("--geojson", type=Path, default=GEOJSON_PATH)
     parser.add_argument("--out", type=Path, default=CORRIDOR_PATH)
     parser.add_argument("--quiet", action="store_true")
     args = parser.parse_args(argv)
-    print("NETRA connectivity")
+    print("Aarnya connectivity")
     run(args.geojson, args.out, verbose=not args.quiet)
     return 0
 

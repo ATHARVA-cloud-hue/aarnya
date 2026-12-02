@@ -1,5 +1,5 @@
 /**
- * Screenshot a NETRA route at a given viewport, and report anything that
+ * Screenshot a Aarnya route at a given viewport, and report anything that
  * would fail the section 7 and section 11 rules of the build brief: a
  * horizontal scrollbar, or a console error.
  *

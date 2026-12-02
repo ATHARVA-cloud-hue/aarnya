@@ -8,7 +8,7 @@ import type { Meta } from '@/lib/schema';
  *
  * The legend states the percentile basis of the tier cut-offs openly, because
  * section 10 of the brief requires anyone to be able to check the thresholds
- * NETRA is using. The "no data" swatch is always present: four cells have no
+ * Aarnya is using. The "no data" swatch is always present: four cells have no
  * NDVI measurement and they must read as unmeasured, not as a low value.
  */
 
@@ -92,7 +92,7 @@ export function MapLegend({
           <div className="w-[42px] shrink-0 pl-1.5">
             <div
               className="h-2.5 w-full border border-line-2"
-              style={{ backgroundColor: '#2A3A31' }}
+              style={{ backgroundColor: '#BDB6A8' }}
               aria-hidden
             />
             <div className="mt-0.5 whitespace-nowrap text-center text-2xs italic leading-none text-dim/80">

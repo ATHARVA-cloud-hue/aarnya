@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-01T13:23:23+00:00",
+ "generated_at": "2026-12-02T05:01:00+00:00",
  "problem_statement": "A 2024 survey by WCS-India and the Maharashtra Forest Department identified 54 adult leopards in and around Sanjay Gandhi National Park, one of the highest densities recorded in any city. How might Mumbai and MMR combine satellite data, citizen science and sensors to detect habitat loss early and predict where human-wildlife encounters will shift next?",
  "core_thesis": "Do not track leopards. Predict where the city traps leopards and people together, confirm it against real evidence, watch only the confirmed points, act early, and learn from every event.",
- "restraint_doctrine": "If NETRA screams every time a leopard appears, you create crowds, crowds create panic, panic creates mobs, and mobs are what actually get people and leopards killed. An over-alerting system is worse than no system.",
- "historical_note": "The 2002-04 attack spike was caused by releasing captured leopards into SGNP, not by construction: 84 of 176 incidents. Habitat loss is real and measurable, but the attack history has a different cause, and NETRA does not attribute that spike to metro or tunnel building.",
- "escalation_rule": "A cell escalates when 2 of 3 triggers fire. Asymmetry rule: a cell must not go red on habitat loss and citizen reports alone, without at least one camera confirmation or volunteer-verified sighting. With 1 of 3 triggers live, NETRA ranks by exposure and holds escalation.",
+ "restraint_doctrine": "If Aarnya screams every time a leopard appears, you create crowds, crowds create panic, panic creates mobs, and mobs are what actually get people and leopards killed. An over-alerting system is worse than no system.",
+ "historical_note": "The 2002-04 attack spike was caused by releasing captured leopards into SGNP, not by construction: 84 of 176 incidents. Habitat loss is real and measurable, but the attack history has a different cause, and Aarnya does not attribute that spike to metro or tunnel building.",
+ "escalation_rule": "A cell escalates when 2 of 3 triggers fire. Asymmetry rule: a cell must not go red on habitat loss and citizen reports alone, without at least one camera confirmation or volunteer-verified sighting. With 1 of 3 triggers live, Aarnya ranks by exposure and holds escalation.",
  "grid_extent": {
   "buffer_km": 2.0,
   "documented_movement_km": 9.0,
@@ -549,8 +549,8 @@
    "key": "grid",
    "label": "1 km cell grid",
    "status": "live",
-   "source": "NETRA register spine, 685 cells, EPSG:32643",
-   "detail": "Reprojected to EPSG:4326 by the NETRA pipeline. Clipped to SGNP, Tungareshwar WLS, Aarey and Film City with a 2 km buffer.",
+   "source": "Aarnya register spine, 685 cells, EPSG:32643",
+   "detail": "Reprojected to EPSG:4326 by the Aarnya pipeline. Clipped to SGNP, Tungareshwar WLS, Aarey and Film City with a 2 km buffer.",
    "limitation": "Grid buffer 2 km. Documented leopard movement up to 9 km. Two of four documented events fall outside the current extent."
   },
   {
@@ -600,7 +600,7 @@
    "label": "Camera trap presence per cell",
    "status": "pending",
    "source": "Maharashtra Forest Department / WCS-India",
-   "detail": "Requires a data-sharing agreement. Station locations for a protected species are deliberately not published, and NETRA does not estimate them.",
+   "detail": "Requires a data-sharing agreement. Station locations for a protected species are deliberately not published, and Aarnya does not estimate them.",
    "blocker": "Data-sharing agreement"
   },
   {
@@ -615,7 +615,7 @@
    "key": "citizen_reports",
    "label": "Citizen reports",
    "status": "pending",
-   "source": "NETRA intake (WhatsApp and web form)",
+   "source": "Aarnya intake (WhatsApp and web form)",
    "detail": "The intake and verification queue are built and operational; the register holds only what operators actually submit. Nothing is seeded.",
    "blocker": "Field deployment"
   }
@@ -699,9 +699,9 @@
  ],
  "message_templates": {
   "green": "",
-  "yellow": "NETRA · YELLOW — {locality} (cell {id})\nLeopard movement detected at a corridor pinch point heading toward settlement.\nPlease keep watch and report any sighting. No public alert has been issued.\n— SGNP Control Room",
-  "orange": "NETRA · ORANGE — {locality} (cell {id})\nA leopard has been detected near your area.\n\nPlease:\n• Stay indoors after dark\n• Bring pets and livestock inside\n• Do NOT go out to look for it\n• Keep children indoors\n\nThe response team is on its way. If you stay indoors there is no immediate\ndanger — leopards usually move on by themselves.\n— Maharashtra Forest Department / SGNP",
-  "red": "NETRA · RED — {locality} (cell {id})\nA leopard is confined and a rescue is under way.\n\nPLEASE DO NOT GATHER AT THE SITE.\nCrowds endanger both people and the animal, and delay the rescue.\n\nClear the area and follow instructions from forest staff and police.\n— Maharashtra Forest Department / SGNP Rescue"
+  "yellow": "Aarnya · YELLOW — {locality} (cell {id})\nLeopard movement detected at a corridor pinch point heading toward settlement.\nPlease keep watch and report any sighting. No public alert has been issued.\n— SGNP Control Room",
+  "orange": "Aarnya · ORANGE — {locality} (cell {id})\nA leopard has been detected near your area.\n\nPlease:\n• Stay indoors after dark\n• Bring pets and livestock inside\n• Do NOT go out to look for it\n• Keep children indoors\n\nThe response team is on its way. If you stay indoors there is no immediate\ndanger — leopards usually move on by themselves.\n— Maharashtra Forest Department / SGNP",
+  "red": "Aarnya · RED — {locality} (cell {id})\nA leopard is confined and a rescue is under way.\n\nPLEASE DO NOT GATHER AT THE SITE.\nCrowds endanger both people and the animal, and delay the rescue.\n\nClear the area and follow instructions from forest staff and police.\n— Maharashtra Forest Department / SGNP Rescue"
  },
  "costs": [
   {
@@ -712,13 +712,13 @@
    "note": "The comparable deployed system."
   },
   {
-   "item": "NETRA pilot (low)",
+   "item": "Aarnya pilot (low)",
    "amount_inr": 4000000,
    "label": "₹40 lakh",
    "kind": "netra"
   },
   {
-   "item": "NETRA pilot (high)",
+   "item": "Aarnya pilot (high)",
    "amount_inr": 6500000,
    "label": "₹65 lakh",
    "kind": "netra"

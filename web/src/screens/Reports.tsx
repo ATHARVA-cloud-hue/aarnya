@@ -26,7 +26,7 @@ import { VerificationQueue } from '@/panels/VerificationQueue';
 
 /** Public WhatsApp intake number is not yet provisioned; the text is. */
 const WA_INTAKE_TEXT =
-  'NETRA leopard report. Location: (share your live location). What I saw: ';
+  'Aarnya leopard report. Location: (share your live location). What I saw: ';
 
 export function Reports() {
   const grid = useGrid();
@@ -148,9 +148,9 @@ export function Reports() {
           flush
           aside={
             <span className="flex items-center gap-2">
-              <Swatch color="#E0B050" label="unverified" />
-              <Swatch color="#4FA37A" label="verified" />
-              <Swatch color="#4A6553" label="rejected" hollow />
+              <Swatch color="#905A19" label="unverified" />
+              <Swatch color="#2B7449" label="verified" />
+              <Swatch color="#8A9680" label="rejected" hollow />
             </span>
           }
         >
@@ -203,7 +203,7 @@ export function Reports() {
               ) : offline ? (
                 <div className="flex h-full flex-col justify-center gap-1.5 text-center">
                   <p className="text-2xs leading-snug text-amber">
-                    The NETRA API is not running, so the queue cannot be read.
+                    The Aarnya API is not running, so the queue cannot be read.
                   </p>
                   <p className="text-2xs leading-snug text-dim">
                     {describeApiError(reports.error)}

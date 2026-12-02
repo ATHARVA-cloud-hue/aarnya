@@ -1,35 +1,46 @@
 import type { Config } from 'tailwindcss';
 
 /**
- * NETRA design system -- build brief section 7.
+ * Aarnya design system -- build brief section 7.
  *
- * A dark operations-room theme: wildlife-aligned, government-serious. Flat
- * surfaces only. No gradients, no drop shadows, no glassmorphism. Saturated
- * colour is reserved for tier status.
+ * A light operations-room theme: warm beige surfaces, forest-green accents,
+ * wildlife-aligned and government-serious. Flat surfaces only. No gradients,
+ * no drop shadows, no glassmorphism. Saturated colour is reserved for tier
+ * status.
+ *
+ * Several accent values are a few points darker than a naive light-theme
+ * swap would give. Yellow and orange in particular cannot keep their dark
+ * theme brightness on a cream panel and stay readable -- every token below
+ * that is ever rendered as text clears WCAG AA (4.5:1) against `panel`, and
+ * `dim` holds the 3.5:1 it had in the dark theme.
  */
 export default {
   content: ['./index.html', './src/**/*.{ts,tsx}'],
   theme: {
     extend: {
       colors: {
-        bg: '#0B1410', // deep forest black
-        'bg-2': '#101C15',
-        panel: '#13211A',
-        'panel-2': '#182A1F',
-        'panel-3': '#1E3327',
-        line: '#24402E',
-        'line-2': '#2F5239',
-        text: '#E9F0EA', // bone
-        muted: '#8CA394',
-        dim: '#62796B',
-        forest: '#4FA37A', // primary accent
-        amber: '#D08A3C', // secondary accent
-        gold: '#E0B050',
+        bg: '#EDE6D6', // warm beige canvas
+        'bg-2': '#E4DAC6', // top bar and secondary surfaces
+        panel: '#F7F2E8', // cream panel surface
+        'panel-2': '#F0E9D9',
+        'panel-3': '#E8DFCC',
+        line: '#D6C9AF', // soft tan border
+        'line-2': '#C2B088',
+        text: '#273528', // deep forest green, near-black
+        muted: '#5A6A54', // muted olive
+        dim: '#717C67', // dim sage, tuned to hold 3.5:1 on the beige canvas
+        forest: '#2B7449', // primary accent
+        amber: '#905A19', // secondary accent
+        gold: '#C59A2B', // declared but unused in components
+        // Traffic-light semantics. Darkened so each stays legible as text on
+        // a cream panel, and pushed apart in hue because a naive darkening
+        // drops yellow and orange into the same brown and makes Watch and
+        // Elevated indistinguishable on the map. Order and meaning unchanged.
         tier: {
-          green: '#3FA55F',
-          yellow: '#E3BC4A',
-          orange: '#E08A3C',
-          red: '#D6473C',
+          green: '#1F7A46',
+          yellow: '#8A6A05',
+          orange: '#B4511A',
+          red: '#BE2F23',
         },
       },
       fontFamily: {

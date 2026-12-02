@@ -23,7 +23,7 @@ import { coord, dec, int, pct, signed } from '@/lib/format';
  *     once behind an `initialised` ref.
  *
  *  2. "If the basemap fails, the data layers still draw on a dark canvas."
- *     The style starts as a plain dark background with no remote dependency,
+ *     The style starts as a plain beige background with no remote dependency,
  *     so the cells always render. A raster basemap is then attached as a
  *     progressive enhancement; if its tiles fail, the map keeps working and
  *     the UI says the basemap is offline.
@@ -60,9 +60,12 @@ export interface ThemeDef {
   property: keyof CellProps;
 }
 
-const RAMP_GREEN = ['#163524', '#1E5234', '#2E7A4A', '#4FA37A', '#8FD0AE'];
-const RAMP_LOSS = ['#1C3326', '#4A4A2A', '#8A6A2E', '#C07A33', '#D6473C'];
-const RAMP_POP = ['#14241B', '#1F4433', '#2F6B4C', '#4FA37A', '#E0B050'];
+// Sequential ramps, light to dark. The direction is inverted from the dark
+// theme for the same reason the surfaces are: on a cream canvas the darkest
+// value must be the strongest reading, not the faintest.
+const RAMP_GREEN = ['#E3EDD8', '#B5D1A8', '#80B183', '#4C8C5E', '#235E3C'];
+const RAMP_LOSS = ['#CFE0C6', '#CFC68C', '#BF8F3C', '#A85C22', '#96271C'];
+const RAMP_POP = ['#E3EAD9', '#BBCFAB', '#86AE7C', '#4E8C5B', '#8F6A18'];
 
 export const THEMES: ThemeDef[] = [
   {
@@ -125,11 +128,11 @@ export const THEMES: ThemeDef[] = [
     unit: 'modelled movement resistance · not field-verified',
     property: 'resistance',
     stops: [
-      { value: 5, color: '#4FA37A', label: '5' },
-      { value: 20, color: '#2E7A4A', label: '20' },
-      { value: 40, color: '#8A6A2E', label: '40' },
-      { value: 60, color: '#C07A33', label: '60' },
-      { value: 77, color: '#D6473C', label: '77' },
+      { value: 5, color: '#A8CBA4', label: '5' },
+      { value: 20, color: '#5E9A6E', label: '20' },
+      { value: 40, color: '#A9892F', label: '40' },
+      { value: 60, color: '#B06329', label: '60' },
+      { value: 77, color: '#A32E22', label: '77' },
     ],
   },
   {
@@ -142,11 +145,11 @@ export const THEMES: ThemeDef[] = [
     unit: 'measured NDVI loss only · gain and no-change greyed',
     property: 'ndvi_loss',
     stops: [
-      { value: 0.005, color: '#2E4435', label: '0.005' },
-      { value: 0.02, color: '#6B5A2C', label: '0.02' },
-      { value: 0.05, color: '#C07A33', label: '0.05' },
-      { value: 0.09, color: '#D6473C', label: '0.09' },
-      { value: 0.13, color: '#F05A4A', label: '0.13' },
+      { value: 0.005, color: '#CFCBA8', label: '0.005' },
+      { value: 0.02, color: '#C9A85C', label: '0.02' },
+      { value: 0.05, color: '#BF7A2E', label: '0.05' },
+      { value: 0.09, color: '#A83A26', label: '0.09' },
+      { value: 0.13, color: '#8C2018', label: '0.13' },
     ],
   },
   {
@@ -195,10 +198,10 @@ export const OPERATIONAL_THEMES = THEMES.filter(
 );
 
 /** Colour for cells with no measurement -- visibly different from a low value. */
-const NO_DATA_COLOR = '#2A3A31';
+const NO_DATA_COLOR = '#BDB6A8';
 
 /** Flat ground tone for cells deliberately suppressed on the loss-only layer. */
-const SUPPRESSED_COLOR = '#1A2821';
+const SUPPRESSED_COLOR = '#DFD8C6';
 
 function fillColor(theme: Theme): ExpressionSpecification {
   if (theme === 'tier') {
@@ -246,7 +249,7 @@ function baseStyle(): StyleSpecification {
     version: 8,
     glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
     sources: {},
-    layers: [{ id: 'bg', type: 'background', paint: { 'background-color': '#0B1410' } }],
+    layers: [{ id: 'bg', type: 'background', paint: { 'background-color': '#EDE6D6' } }],
   };
 }
 
@@ -255,7 +258,7 @@ function baseStyle(): StyleSpecification {
  * key and no account -- section 13 of the brief forbids a mapping service
  * that requires a paid key.
  *
- * The layers below are authored in the NETRA palette rather than pulled from
+ * The layers below are authored in the Aarnya palette rather than pulled from
  * an off-the-shelf style, so the basemap reads as context and never competes
  * with the tier colours. Every one of them is optional: if the tiles fail,
  * the cells still draw on the flat dark canvas.
@@ -285,14 +288,14 @@ const BASEMAP_LAYERS: maplibregl.LayerSpecification[] = [
     type: 'fill',
     source: BASEMAP_SOURCE,
     'source-layer': 'landcover',
-    paint: { 'fill-color': '#0F1D16', 'fill-opacity': 0.75 },
+    paint: { 'fill-color': '#E2DCC4', 'fill-opacity': 0.75 },
   },
   {
     id: 'bm-park',
     type: 'fill',
     source: BASEMAP_SOURCE,
     'source-layer': 'park',
-    paint: { 'fill-color': '#12271C', 'fill-opacity': 0.8 },
+    paint: { 'fill-color': '#CBDCC4', 'fill-opacity': 0.8 },
   },
   {
     // Residential fabric: the single most important basemap layer here.
@@ -306,7 +309,7 @@ const BASEMAP_LAYERS: maplibregl.LayerSpecification[] = [
       ['literal', ['residential', 'suburb', 'neighbourhood', 'quarter']],
     ],
     paint: {
-      'fill-color': '#202B24',
+      'fill-color': '#DCD2BE',
       'fill-opacity': ['interpolate', ['linear'], ['zoom'], 9, 0.75, 13, 0.95],
     },
   },
@@ -321,14 +324,14 @@ const BASEMAP_LAYERS: maplibregl.LayerSpecification[] = [
       ['get', 'class'],
       ['literal', ['industrial', 'commercial', 'retail']],
     ],
-    paint: { 'fill-color': '#27332B', 'fill-opacity': 0.9 },
+    paint: { 'fill-color': '#D2C7B0', 'fill-opacity': 0.9 },
   },
   {
     id: 'bm-water',
     type: 'fill',
     source: BASEMAP_SOURCE,
     'source-layer': 'water',
-    paint: { 'fill-color': '#081920' },
+    paint: { 'fill-color': '#C3D4DC' },
   },
   {
     id: 'bm-building',
@@ -336,7 +339,7 @@ const BASEMAP_LAYERS: maplibregl.LayerSpecification[] = [
     source: BASEMAP_SOURCE,
     'source-layer': 'building',
     minzoom: 12,
-    paint: { 'fill-color': '#2C3A31', 'fill-opacity': 0.8 },
+    paint: { 'fill-color': '#CFC4AC', 'fill-opacity': 0.8 },
   },
   {
     // Minor roads carry the density signal; they fade in as you zoom.
@@ -351,7 +354,7 @@ const BASEMAP_LAYERS: maplibregl.LayerSpecification[] = [
       ['literal', ['tertiary', 'minor', 'service', 'residential']],
     ],
     paint: {
-      'line-color': '#2A3A30',
+      'line-color': '#CDBFA4',
       'line-width': ['interpolate', ['linear'], ['zoom'], 10, 0.25, 15, 1.1],
       'line-opacity': ['interpolate', ['linear'], ['zoom'], 10, 0.55, 13, 0.9],
     },
@@ -367,7 +370,7 @@ const BASEMAP_LAYERS: maplibregl.LayerSpecification[] = [
       ['literal', ['motorway', 'trunk', 'primary', 'secondary']],
     ],
     paint: {
-      'line-color': '#3C5244',
+      'line-color': '#BBAA8A',
       'line-width': ['interpolate', ['linear'], ['zoom'], 8, 0.5, 14, 2.4],
     },
   },
@@ -380,7 +383,7 @@ const BASEMAP_LAYERS: maplibregl.LayerSpecification[] = [
     'source-layer': 'transportation',
     filter: ['==', ['get', 'class'], 'rail'],
     paint: {
-      'line-color': '#4A6553',
+      'line-color': '#A89572',
       'line-width': 0.7,
       'line-dasharray': [3, 2],
     },
@@ -392,7 +395,7 @@ const BASEMAP_LAYERS: maplibregl.LayerSpecification[] = [
     'source-layer': 'boundary',
     filter: ['<=', ['get', 'admin_level'], 6],
     paint: {
-      'line-color': '#2F5239',
+      'line-color': '#C2B088',
       'line-width': 0.7,
       'line-opacity': 0.7,
     },
@@ -511,7 +514,7 @@ export function CellMap({
       new maplibregl.AttributionControl({
         compact: true,
         customAttribution:
-          'Cells: NETRA register spine · NDVI: Sentinel-2 · Population: WorldPop',
+          'Cells: Aarnya register spine · NDVI: Sentinel-2 · Population: WorldPop',
       }),
       'bottom-right',
     );
@@ -523,7 +526,7 @@ export function CellMap({
         setBasemapFailed(true);
         return;
       }
-      console.warn('[NETRA] map error', event?.error);
+      console.warn('[Aarnya] map error', event?.error);
     });
 
     instance.on('load', () => {
@@ -582,7 +585,7 @@ export function CellMap({
           type: 'line',
           source: SOURCE_ID,
           paint: {
-            'line-color': '#0B1410',
+            'line-color': '#D6C9AF',
             'line-width': 0.4,
             'line-opacity': 0.55,
           },
@@ -595,7 +598,7 @@ export function CellMap({
           type: 'line',
           source: SOURCE_ID,
           paint: {
-            'line-color': '#E9F0EA',
+            'line-color': '#273528',
             'line-width': [
               'case',
               ['boolean', ['feature-state', 'selected'], false],
@@ -609,7 +612,7 @@ export function CellMap({
         });
       }
     } catch (cause) {
-      console.error('[NETRA] failed to add cell layers', cause);
+      console.error('[Aarnya] failed to add cell layers', cause);
       setFatal('The cell layers could not be added to the map.');
     }
   }, [ready, cells, theme]);
@@ -641,7 +644,7 @@ export function CellMap({
       }
     } catch (cause) {
       // A missing basemap is cosmetic; never let it break the screen.
-      console.warn('[NETRA] basemap unavailable', cause);
+      console.warn('[Aarnya] basemap unavailable', cause);
       setBasemapFailed(true);
     }
   }, [ready, showBasemap]);
@@ -675,8 +678,8 @@ export function CellMap({
           source: SITES_SOURCE,
           paint: {
             'circle-radius': 4,
-            'circle-color': '#E9F0EA',
-            'circle-stroke-color': '#0B1410',
+            'circle-color': '#273528',
+            'circle-stroke-color': '#F7F2E8',
             'circle-stroke-width': 1.5,
             // Sites outside the grid are drawn hollow, so the limitation is
             // visible on the map and not only in the text.
@@ -695,7 +698,7 @@ export function CellMap({
         showSites ? 'visible' : 'none',
       );
     } catch (cause) {
-      console.warn('[NETRA] documented sites unavailable', cause);
+      console.warn('[Aarnya] documented sites unavailable', cause);
     }
   }, [ready, incidents, showSites]);
 
@@ -732,26 +735,26 @@ export function CellMap({
             'circle-color': [
               'match',
               ['get', 'state'],
-              'verified', '#4FA37A',
-              'rejected', '#0B1410',
-              'draft', '#E9F0EA',
-              '#E0B050',
+              'verified', '#2B7449',
+              'rejected', '#EDE6D6',
+              'draft', '#273528',
+              '#905A19',
             ],
             'circle-stroke-width': 1.5,
             'circle-stroke-color': [
               'match',
               ['get', 'state'],
-              'verified', '#8FD0AE',
-              'rejected', '#4A6553',
-              'draft', '#E9F0EA',
-              '#E0B050',
+              'verified', '#1F5737',
+              'rejected', '#8A9680',
+              'draft', '#273528',
+              '#6E440F',
             ],
             'circle-opacity': 0.95,
           },
         });
       }
     } catch (cause) {
-      console.warn('[NETRA] report pins unavailable', cause);
+      console.warn('[Aarnya] report pins unavailable', cause);
     }
   }, [ready, pins]);
 
@@ -778,7 +781,7 @@ export function CellMap({
     try {
       instance.setPaintProperty(FILL_LAYER, 'fill-color', fillColor(theme));
     } catch (cause) {
-      console.warn('[NETRA] could not recolour cells', cause);
+      console.warn('[Aarnya] could not recolour cells', cause);
     }
   }, [ready, theme]);
 
@@ -879,7 +882,7 @@ export function CellMap({
         );
       }
     } catch (cause) {
-      console.warn('[NETRA] could not set feature state', cause);
+      console.warn('[Aarnya] could not set feature state', cause);
     }
   }, [ready, rankedKey, selected]);
 
@@ -892,7 +895,7 @@ export function CellMap({
     try {
       source.setData(cells as unknown as GeoJSON.FeatureCollection);
     } catch (cause) {
-      console.warn('[NETRA] could not update cell data', cause);
+      console.warn('[Aarnya] could not update cell data', cause);
     }
   }, [ready, cells]);
 

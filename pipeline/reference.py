@@ -1,5 +1,5 @@
 """
-Reference data: every constant on screen in NETRA that is not computed from
+Reference data: every constant on screen in Aarnya that is not computed from
 the register spine comes from here, with its source attached.
 
 Section 4 and section 10 of the build brief are hard requirements: no figure
@@ -260,7 +260,7 @@ INCIDENTS: list[dict] = [
 # ---------------------------------------------------------------------------
 # Awareness and outreach sessions, appendix of the WCS two-year report.
 # Real, sourced, and the clearest evidence that the human half of the response
-# already exists -- which is NETRA's cost argument on /method.
+# already exists -- which is Aarnya's cost argument on /method.
 # ---------------------------------------------------------------------------
 
 OUTREACH_SESSIONS: list[dict] = [
@@ -367,8 +367,8 @@ LAYERS: list[dict] = [
         "key": "grid",
         "label": "1 km cell grid",
         "status": "live",
-        "source": "NETRA register spine, 685 cells, EPSG:32643",
-        "detail": "Reprojected to EPSG:4326 by the NETRA pipeline. "
+        "source": "Aarnya register spine, 685 cells, EPSG:32643",
+        "detail": "Reprojected to EPSG:4326 by the Aarnya pipeline. "
                   "Clipped to SGNP, Tungareshwar WLS, Aarey and Film City "
                   "with a 2 km buffer.",
         "limitation": GRID_EXTENT_LIMITATION,
@@ -428,7 +428,7 @@ LAYERS: list[dict] = [
         "source": "Maharashtra Forest Department / WCS-India",
         "detail": "Requires a data-sharing agreement. Station locations for "
                   "a protected species are deliberately not published, and "
-                  "NETRA does not estimate them.",
+                  "Aarnya does not estimate them.",
         "blocker": "Data-sharing agreement",
     },
     {
@@ -443,7 +443,7 @@ LAYERS: list[dict] = [
         "key": "citizen_reports",
         "label": "Citizen reports",
         "status": "pending",
-        "source": "NETRA intake (WhatsApp and web form)",
+        "source": "Aarnya intake (WhatsApp and web form)",
         "detail": "The intake and verification queue are built and "
                   "operational; the register holds only what operators "
                   "actually submit. Nothing is seeded.",
@@ -488,7 +488,7 @@ ESCALATION_RULE = (
     "A cell escalates when 2 of 3 triggers fire. Asymmetry rule: a cell must "
     "not go red on habitat loss and citizen reports alone, without at least "
     "one camera confirmation or volunteer-verified sighting. With 1 of 3 "
-    "triggers live, NETRA ranks by exposure and holds escalation."
+    "triggers live, Aarnya ranks by exposure and holds escalation."
 )
 
 # ---------------------------------------------------------------------------
@@ -552,7 +552,7 @@ TIER_DOCTRINE: list[dict] = [
 MESSAGE_TEMPLATES: dict[str, str] = {
     "green": "",
     "yellow": (
-        "NETRA · YELLOW — {locality} (cell {id})\n"
+        "Aarnya · YELLOW — {locality} (cell {id})\n"
         "Leopard movement detected at a corridor pinch point heading toward "
         "settlement.\n"
         "Please keep watch and report any sighting. No public alert has been "
@@ -560,7 +560,7 @@ MESSAGE_TEMPLATES: dict[str, str] = {
         "— SGNP Control Room"
     ),
     "orange": (
-        "NETRA · ORANGE — {locality} (cell {id})\n"
+        "Aarnya · ORANGE — {locality} (cell {id})\n"
         "A leopard has been detected near your area.\n"
         "\n"
         "Please:\n"
@@ -575,7 +575,7 @@ MESSAGE_TEMPLATES: dict[str, str] = {
         "— Maharashtra Forest Department / SGNP"
     ),
     "red": (
-        "NETRA · RED — {locality} (cell {id})\n"
+        "Aarnya · RED — {locality} (cell {id})\n"
         "A leopard is confined and a rescue is under way.\n"
         "\n"
         "PLEASE DO NOT GATHER AT THE SITE.\n"
@@ -600,13 +600,13 @@ COSTS: list[dict] = [
         "note": "The comparable deployed system.",
     },
     {
-        "item": "NETRA pilot (low)",
+        "item": "Aarnya pilot (low)",
         "amount_inr": 4000000,
         "label": "₹40 lakh",
         "kind": "netra",
     },
     {
-        "item": "NETRA pilot (high)",
+        "item": "Aarnya pilot (high)",
         "amount_inr": 6500000,
         "label": "₹65 lakh",
         "kind": "netra",
@@ -628,7 +628,7 @@ COST_LINES: list[dict] = [
 HISTORICAL_NOTE = (
     "The 2002-04 attack spike was caused by releasing captured leopards into "
     "SGNP, not by construction: 84 of 176 incidents. Habitat loss is real and "
-    "measurable, but the attack history has a different cause, and NETRA does "
+    "measurable, but the attack history has a different cause, and Aarnya does "
     "not attribute that spike to metro or tunnel building."
 )
 
@@ -648,7 +648,7 @@ CORE_THESIS = (
 )
 
 RESTRAINT_DOCTRINE = (
-    "If NETRA screams every time a leopard appears, you create crowds, crowds "
+    "If Aarnya screams every time a leopard appears, you create crowds, crowds "
     "create panic, panic creates mobs, and mobs are what actually get people "
     "and leopards killed. An over-alerting system is worse than no system."
 )

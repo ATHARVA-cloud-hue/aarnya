@@ -30,12 +30,12 @@ const container = document.getElementById('root');
 if (!container) {
   // Nothing to mount into: say so in the document rather than failing silently.
   document.body.innerHTML =
-    '<pre style="color:#E9F0EA;background:#0B1410;padding:16px;font:13px ui-monospace">' +
-    'NETRA could not start: #root is missing from index.html.</pre>';
+    '<pre style="color:#273528;background:#EDE6D6;padding:16px;font:13px ui-monospace">' +
+    'Aarnya could not start: #root is missing from index.html.</pre>';
 } else {
   createRoot(container).render(
     <StrictMode>
-      <ErrorBoundary label="NETRA console">
+      <ErrorBoundary label="Aarnya console">
         <QueryClientProvider client={queryClient}>
           <BrowserRouter>
             <App />

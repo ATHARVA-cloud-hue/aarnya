@@ -24,10 +24,10 @@ import type { HistogramBin, Meta } from '@/lib/schema';
  * chart directly.
  */
 
-const GAIN = '#2E7A4A';
-const NEUTRAL = '#4A4A2A';
-const LOSS = '#C07A33';
-const TRIGGER = '#D6473C';
+const GAIN = '#3C8A57';
+const NEUTRAL = '#9A9460';
+const LOSS = '#B06329';
+const TRIGGER = '#C0392B';
 
 interface Props {
   bins: HistogramBin[];
@@ -86,33 +86,33 @@ export function LossHistogram({ bins, meta, firing }: Props) {
           >
             <XAxis
               dataKey="label"
-              tick={{ fontSize: 8, fill: '#6E8578' }}
+              tick={{ fontSize: 8, fill: '#5A6A54' }}
               tickLine={false}
-              axisLine={{ stroke: '#243A2D' }}
+              axisLine={{ stroke: '#D6C9AF' }}
               interval={3}
             />
             <YAxis
-              tick={{ fontSize: 8, fill: '#6E8578' }}
+              tick={{ fontSize: 8, fill: '#5A6A54' }}
               tickLine={false}
               axisLine={false}
               width={34}
             />
             <ReferenceLine
               x={data.find((d) => d.mid >= 0)?.label}
-              stroke="#3E5A48"
+              stroke="#C2B088"
               strokeDasharray="2 2"
             />
             <Tooltip
-              cursor={{ fill: 'rgba(255,255,255,0.04)' }}
+              cursor={{ fill: 'rgba(39,53,40,0.06)' }}
               contentStyle={{
-                background: '#101A14',
-                border: '1px solid #2A4133',
+                background: '#F7F2E8',
+                border: '1px solid #D6C9AF',
                 borderRadius: 0,
                 fontSize: 11,
                 padding: '4px 7px',
               }}
-              labelStyle={{ color: '#9FB3A6', fontSize: 10 }}
-              itemStyle={{ color: '#D6E3DA' }}
+              labelStyle={{ color: '#5A6A54', fontSize: 10 }}
+              itemStyle={{ color: '#273528' }}
               formatter={(value: number, _n, item) => {
                 const bin = item.payload as HistogramBin;
                 return [
